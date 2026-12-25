@@ -1,0 +1,105 @@
+{
+ "lang": "pt",
+ "dir": "ltr",
+ "name": "Jafar Bdran",
+ "tagline": "TECNOLOGIA E CIBERSEGURANÇA",
+ "author": "Jafar Bdran",
+ "origin": "https://pt-news.jafarbdran.com",
+ "desc": "Notícias de cibersegurança e tecnologia: ataques, vulnerabilidades, vazamentos de dados e privacidade, pelo jornalista Jafar Bdran.",
+ "nav": [
+  "Tecnologia",
+  "Vazamentos de dados",
+  "Ransomware",
+  "Segurança corporativa",
+  "Privacidade",
+  "Vulnerabilidades",
+  "Dispositivos"
+ ],
+ "sections": {
+  "Tecnologia": [
+   "tech-news",
+   "O que se move na tecnologia: plataformas, empresas e decisões que chegam aos utilizadores."
+  ],
+  "Vazamentos de dados": [
+   "data-leaks",
+   "Ataques e fugas que atingiram dados de pessoas: o que saiu, quem o reconheceu e o que continua por confirmar."
+  ],
+  "Ransomware": [
+   "ransomware",
+   "Grupos de resgate e as suas vítimas: quem pagou, quem recusou e o que diz realmente um comunicado oficial."
+  ],
+  "Segurança corporativa": [
+   "corporate-security",
+   "Incidentes que começam num único fornecedor e chegam a milhares de organizações."
+  ],
+  "Privacidade": [
+   "privacy",
+   "O que é recolhido sobre si, quem o pode guardar e como reduzir o que sai das suas mãos."
+  ],
+  "Vulnerabilidades": [
+   "vulnerabilities",
+   "Falhas e erros de software: gravidade, afetados e se a correção chegou mesmo."
+  ],
+  "Dispositivos": [
+   "devices",
+   "Telemóveis, computadores e acessórios: lançamentos, atualizações e análises."
+  ],
+  "Artigos": [
+   "articles",
+   "Análises mais longas: a história por trás da notícia."
+  ],
+  "Investigação": [
+   "research",
+   "Investigações e relatórios extensos em cibersegurança e informação."
+  ]
+ },
+ "t": {
+  "menu": "Menu",
+  "search_ph": "Pesquisar neste site…",
+  "no_results": "Sem resultados",
+  "try_again": "Tente outra palavra",
+  "search_failed": "Pesquisa indisponível",
+  "lead": "Destaques",
+  "latest": "Últimas publicações",
+  "all": "Todos",
+  "rss": "RSS",
+  "home": "Início",
+  "related": "Artigos relacionados",
+  "share": "Partilhar:",
+  "copy": "Copiar ligação",
+  "copied": "Copiado",
+  "read": "min de leitura",
+  "items": "artigos",
+  "empty": "Ainda não há nada aqui. Esta secção enche-se com o primeiro artigo.",
+  "about": "Quem somos",
+  "policy": "Política editorial e correções",
+  "contact": "Contacto",
+  "rights": "Todos os direitos reservados",
+  "terms": "Termos e privacidade em",
+  "main_site": "o site principal",
+  "ifj": "Membro da Federação Internacional de Jornalistas (IFJ)",
+  "nf_title": "Página não encontrada",
+  "nf_text": "A página que procura não existe ou o endereço mudou.",
+  "nf_btn": "Ir para a página inicial",
+  "stub_chip": "Em migração",
+  "stub_text": "Este artigo está publicado no site atual e será reconstruído aqui com o resto do arquivo quando chegar a exportação completa. O endereço e a data de publicação mantêm-se, por isso nada muda para o leitor.",
+  "stub_link": "Ler agora no site atual",
+  "logo_alt": "Logótipo de Jafar Bdran",
+  "mode": "Alternar entre dia e noite",
+  "search": "Pesquisar"
+ },
+ "months": [
+  "janeiro",
+  "fevereiro",
+  "março",
+  "abril",
+  "maio",
+  "junho",
+  "julho",
+  "agosto",
+  "setembro",
+  "outubro",
+  "novembro",
+  "dezembro"
+ ]
+}
