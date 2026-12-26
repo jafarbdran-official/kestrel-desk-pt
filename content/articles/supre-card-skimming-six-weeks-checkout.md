@@ -27,5 +27,3 @@ A decisão que um responsável de uma loja online árabe deve tomar resume-se a 
 Para o cliente há uma decisão simples: se pagaste numa loja durante um período suspeito, vigia o extrato pelo menos duas semanas e pede um cartão novo se aparecer qualquer débito que não reconheças, porque o cartão roubado costuma ser usado semanas depois, não no mesmo dia.
 
 O que não sabemos: se os cartões foram realmente usados, quantas pessoas exatamente foram roubadas, se a empresa revelará detalhes sobre o fornecedor por onde entrou o código e se os fornecedores onde os scripts estavam alojados mudarão práticas. O que sabemos é que passaram seis semanas até à deteção, e que a deteção veio de investigadores externos e não da loja.
-
-Descrição de capa (estilo 2, sem texto de fonte, apenas o logotipo): o ecrã de um telefone com uma página de pagamento iluminada dentro de um carro à noite e um reflexo de luz no vidro, sem rostos e sem logotipos. Categoria: Violações de dados. Etiquetas: Supré, skimming de cartões, comércio eletrónico, WebRTC, código de terceiros, Austrália.

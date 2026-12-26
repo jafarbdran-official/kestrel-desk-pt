@@ -29,5 +29,3 @@ A decisão que um responsável de um portal de serviços públicos num país ár
 Ao viajante resta vigiar as mensagens que dizem vir da alfândega nas próximas semanas, não introduzir dados de passaporte num link que chegue por mensagem, e desconfiar de uma chamada que peça para confirmar uma «declaração pendente» ou pagar uma multa.
 
 O que ainda não sabemos: quem realizou o ataque, porque a entidade o descreveu como assistido por IA, a janela exata dos registos expostos, e se saíram números de passaporte completos ou ficaram ocultos como a entidade disse. A entidade afirmou que a investigação continua.
-
-Descrição de capa (estilo 2, sem texto de fonte, apenas o logotipo): uma sala de chegadas de aeroporto internacional à noite, viajantes a preencher formulários no telemóvel, um painel iluminado sem texto legível, sem logotipos. Categoria: Violações de dados. Etiquetas: Coreia do Sul, alfândega, dados de viajantes, passaportes, retenção de dados, phishing.

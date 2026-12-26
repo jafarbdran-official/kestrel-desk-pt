@@ -27,5 +27,3 @@ A decisão que um responsável de uma operadora árabe deve tomar depois deste c
 Para o utilizador há uma decisão simples que não precisa de advogado: um cartão comprado sem identidade é um cartão que pode ser usado no teu nome ou contra ti, e pedir o documento na compra não é humilhação mas o elo que permite saber quem enviou a mensagem que te extorque.
 
 O que não sabemos: o detalhe das infrações por operador, se as multas serão contestadas em tribunal, se os indicadores de medição foram publicados e se o método de fiscalização mudou entre 2024 e 2026. O comunicado deu totais e razões gerais e não publicou tabelas de medição.
-
-Descrição de capa (estilo 2, sem texto de fonte, apenas o logotipo): uma prateleira com cartões SIM embalados e à frente um caderno de nomes aberto e uma caneta, sem rostos e sem logotipos. Categoria: Notícias. Etiquetas: Argélia, telecomunicações, identificação de assinantes, multas, qualidade de serviço, Mobilis.
