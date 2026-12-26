@@ -1,0 +1,31 @@
+---
+title: "Argélia: multas a três operadores, a maior à Mobilis, e a causa não é só a rede mas os processos dos assinantes"
+date: "2026-12-26"
+category: "Privacidade"
+slug: "algeria-telecom-fines-subscriber-files"
+summary: "A autoridade reguladora dos correios e comunicações eletrónicas da Argélia anunciou num comunicado datado de 17 de dezembro multas aos três operadores móveis num total de 411,07 milhões de dinares, cerca de 2,9 milhões de dólares ao câmbio citado pelo Rio Times a 21 de dezembro, segundo o TSA no mesmo dia. A repartição: 248,96 milhões para a Mobilis, 110,12 milhões para a Ooredoo e 51,98 milhões p"
+cover: "/assets/covers/algeria-telecom-fines-subscriber-files.webp"
+tags: ["Argélia", "telecomunicações", "identificação de assinantes", "multas", "qualidade de serviço", "Mobilis"]
+---
+
+A autoridade reguladora dos correios e comunicações eletrónicas da Argélia anunciou num comunicado datado de 17 de dezembro multas aos três operadores móveis num total de 411,07 milhões de dinares, cerca de 2,9 milhões de dólares ao câmbio citado pelo Rio Times a 21 de dezembro, segundo o TSA no mesmo dia. A repartição: 248,96 milhões para a Mobilis, 110,12 milhões para a Ooredoo e 51,98 milhões para a Djezzy, a terceira série de sanções financeiras desde 2022.
+
+A autoridade disse que as multas seguiram quatro campanhas de controlo que incluíram a avaliação da cobertura e da qualidade de serviço das redes 2G e 3G em eixos rodoviários e autoestradas, em particular a autoestrada Este-Oeste, e a verificação da identificação de assinantes nas redes 2G, 3G, 4G e 5G. Os controlos encontraram falhas nos requisitos de cobertura e qualidade por um lado, e na conformidade e transmissão dos processos físicos dos assinantes por outro, com a multa de 33 milhões de dinares à Djezzy ligada a infrações de identificação segundo o comunicado.
+
+A notícia pode ler-se como uma história sobre preços e qualidade de rede, mas o que merece uma pausa é que parte da multa não é sobre a rede mas sobre o processo do assinante. A identificação do assinante não é uma formalidade administrativa: é a condição que torna possível qualquer investigação de fraude, extorsão ou ameaças, porque estabelece quem está por trás de um número. Quando o regulador exige a conformidade e transmissão dos processos físicos, exige que o arquivo contenha um papel com uma identidade, não um nome escrito num sistema sem suporte.
+
+O sentido prático do processo em papel é ser a prova que se sustenta perante um juiz: o registo digital diz que o número está em nome de alguém, e o processo em papel leva a imagem do seu documento e a sua assinatura. Quando o processo se perde ou não é transmitido, o registo digital fica uma afirmação sem apoio, e qualquer litígio sobre um número passa a litígio sobre uma palavra, o que faz do controlo de processos um controlo da possibilidade de provar um direito e não do papel em si.
+
+A condição técnica desta fiscalização é que a identificação na Argélia assenta num processo físico ao lado do registo digital, e o operador tem de o transmitir e reconciliar. Por isso a falha não está numa torre de rede nem num programa, mas numa cadeia humana: um agente vende um cartão, preenche-se um formulário, move-se um papel, guarda-se um arquivo. A cadeia humana é o que costuma ser explorado para vender cartões em nomes que não são dos utilizadores, e o que depois aparece em casos de fraude como números sem dono.
+
+Quem está realmente exposto neste caso? O utilizador que recebe uma mensagem fraudulenta de um número que não pode ser rastreado, e a vítima que procura o titular de um número e lhe dizem que o processo está incompleto. Quem pensa estar exposto e não está? Quem supõe que a multa significa que a rede do operador foi atacada ou que os seus dados foram expostos: aqui a multa é por incumprimento regulatório, não por incidente de segurança, e a diferença entre os dois é grande em significado e em remédio.
+
+A ideia que merece uma pausa é que a multa é uma ferramenta de divulgação e não apenas de castigo. O total de 2024 foi muito maior: 721,8 milhões de dinares só para a Mobilis, 249,5 milhões para a Ooredoo e 82 milhões para a Djezzy, segundo os números que o TSA reportou. A descida para 411 milhões este ano, cerca de 61 por cento abaixo de 2024, pode significar melhor cumprimento, e pode significar mudança na intensidade da fiscalização ou na forma de contar as infrações, e ninguém fora do regulador tem o suficiente para escolher entre as duas leituras. Esse é o ponto a dizer com clareza em vez de ler os números como veredicto final sobre qualquer operador.
+
+A decisão que um responsável de uma operadora árabe deve tomar depois deste comunicado resume-se a quatro pontos. Primeiro, tratar a identificação do assinante como controlo de segurança e não como etapa de venda, porque um cartão vendido sem identidade se torna ferramenta de crime sem dono conhecido. Segundo, medir a qualidade dos processos e não o seu número, porque um processo completo no arquivo que não é transmitido a tempo é uma infração à espera de acontecer. Terceiro, separar a responsabilidade do agente da do operador nos relatórios internos, porque a maior parte da falha nasce no ponto de venda e não na sede. Quarto, publicar os indicadores em que a multa se baseou, porque um mercado que sabe que a cobertura na autoestrada é medida sabe onde investir.
+
+Para o utilizador há uma decisão simples que não precisa de advogado: um cartão comprado sem identidade é um cartão que pode ser usado no teu nome ou contra ti, e pedir o documento na compra não é humilhação mas o elo que permite saber quem enviou a mensagem que te extorque.
+
+O que não sabemos: o detalhe das infrações por operador, se as multas serão contestadas em tribunal, se os indicadores de medição foram publicados e se o método de fiscalização mudou entre 2024 e 2026. O comunicado deu totais e razões gerais e não publicou tabelas de medição.
+
+Descrição de capa (estilo 2, sem texto de fonte, apenas o logotipo): uma prateleira com cartões SIM embalados e à frente um caderno de nomes aberto e uma caneta, sem rostos e sem logotipos. Categoria: Notícias. Etiquetas: Argélia, telecomunicações, identificação de assinantes, multas, qualidade de serviço, Mobilis.
