@@ -21,3 +21,5 @@ Três cores novas para o suporte Pixelsnap Ring Stand: Canyon, Olive e Obsidian.
 ### Preços
 
 A publicação não indica os preços dos acessórios, por isso convém consultar a Google Store.
+
+A minha opinião: é uma notícia secundária face aos telemóveis, mas a capa transparente era um pedido recorrente.

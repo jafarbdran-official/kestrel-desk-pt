@@ -45,3 +45,5 @@ Mas o maior obstáculo fica fora destas mudanças: o acesso ao mercado. Publicar
 ### A minha opinião
 
 O mais importante aqui não é o FSR, mas o fim da aprovação prévia das ideias. Que um pequeno estúdio espere duas semanas para saber se o seu conceito é aceite é exactamente o tipo de obstáculo que empurra os programadores para o PC. Retirar esse passo diz que a Microsoft quer ouvir falar dos jogos depois de estarem feitos, não antes de começarem.
+
+Mas um desbloqueio parcial continua parcial: uma consola de loja com funções em falta não equivale a um kit de desenvolvimento e pode criar problemas difíceis de diagnosticar, porque a diferença entre os dois aparelhos não é explicada. Espero que a Microsoft publique uma tabela clara do que falta, para que o programador saiba quando precisa de hardware real.

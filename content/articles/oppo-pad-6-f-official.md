@@ -47,3 +47,5 @@ O mercado do tablet económico na região árabe assenta em dois usos: a educaç
 ### A minha opinião
 
 Este tablet compreende bem a sua função: ecrã grande, bateria enorme e preço baixo, com concessões claras no desempenho. É a forma correta de um tablet económico, porque quem o compra não quer correr jogos pesados, mas ver, ler e fazer chamadas.
+
+O número que merece atenção é o dos 1400 ciclos de carregamento: a OPPO declara abertamente a vida da bateria, algo raro nesta categoria. Se as empresas anunciassem este dado em todos os aparelhos, escolher seria muito mais fácil, porque é a vida da bateria que determina de facto a vida de um tablet.

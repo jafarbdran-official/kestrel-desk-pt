@@ -39,3 +39,5 @@ Em separado, o IT之家 notou a 7 de dezembro que a mesma versão acrescentou um
 ### A minha opinião
 
 O mais importante nesta atualização não é a barra de IA nem os fundos, mas a entrada para o iCloud. Uma empresa que constrói um sistema totalmente fechado abre uma porta ao serviço de um concorrente, o que significa que percebe que os seus utilizadores também têm aparelhos Apple e precisam dos seus ficheiros. É uma admissão prática de que o fecho total já não é possível.
+
+Por outro lado, a quantidade de funções pequenas numa só atualização torna difícil ao utilizador saber o que mudou de facto. Gostaria que a Huawei publicasse notas breves com cinco pontos em vez de uma lista longa, porque uma função que o utilizador não conhece não existe. Acrescentaria que a disponibilidade sem limites não significa que cada aparelho receba a atualização no mesmo dia, apenas que a empresa já não limita o número de utilizadores, e a distribuição continua a chegar por vagas conforme o modelo e a região.

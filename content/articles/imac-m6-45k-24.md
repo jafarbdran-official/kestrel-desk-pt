@@ -17,3 +17,5 @@ Segundo a nota da empresa, o M6 tem um processador até 12 núcleos (mais dois d
 ### Para quem é?
 
 A Apple aponta às famílias, aos estudantes, aos criadores que estão a começar e às pequenas empresas. O equipamento funciona com macOS 27.
+
+A minha opinião: quem tem um iMac com M1 ou Intel vai notar a diferença, enquanto para quem tem um M4 o salto será muito menor do que os títulos sugerem. Vale a pena ler com atenção as comparações da Apple, porque cada número é medido contra uma máquina concreta. Na parte do comunicado abrangida por este texto não aparecem o preço nem a data de disponibilidade, por isso convém consultar a página oficial da Apple.

@@ -45,3 +45,5 @@ Não é certo que a versão verde azeitona chegue aos mercados do Médio Oriente
 ### A minha opinião
 
 Lançar uma cor nova tornou-se um substituto barato de lançar um aparelho. Não é um defeito em si, mas mostra que o ciclo de inovação no segmento alto ficou mais lento do que o ciclo de marketing. As empresas precisam de notícias de dois em dois meses, o hardware não muda de dois em dois meses, e por isso enchem a pausa com cores.
+
+O que merece acompanhamento é o preço mais do que a cor. Se a versão verde azeitona chegar apenas na configuração mais alta, será um aumento de custo e não uma opção adicional, e é isso que o comprador deve saber antes de decidir.

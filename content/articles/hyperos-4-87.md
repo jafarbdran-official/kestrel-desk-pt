@@ -21,3 +21,5 @@ Um material de vidro suave e efeitos de luz que reagem ao toque e ao arrastar, e
 ### Disponibilidade
 
 A página indica que a implementação começa no início de novembro de 2026 e que o calendário é estimativo e varia conforme a região, o operador e o modelo.
+
+A minha opinião: os números vêm de testes internos da empresa, e uma diferença de uma fração de segundo entre duas versões do sistema exige uma medição independente.

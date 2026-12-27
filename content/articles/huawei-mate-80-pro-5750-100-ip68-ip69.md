@@ -21,3 +21,5 @@ Uma câmara principal de 50 MP com abertura variável de f/1,4 a f/4,0 e estabil
 ### Memória e bateria
 
 16 GB de memória e 512 GB de armazenamento, sem suporte para cartão externo. Bateria de 5750 mAh com carregamento por cabo até 100 W e sem fios até 80 W. Funciona com EMUI 15.0. A página oficial de especificações não indica preço nem data de lançamento, por isso convém consultar a loja oficial do seu país.
+
+A minha opinião: o carregamento sem fios de 80 W e a abertura variável são o mais destacado da página, enquanto o desempenho real exige análises independentes.

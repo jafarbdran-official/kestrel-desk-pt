@@ -41,3 +41,5 @@ Não há preço para nenhuma das versões, nem lista de mercados concretos, nem 
 ### A minha opinião
 
 O mais importante nestas fugas não é a data, mas o design: o padrão chamado gato flutuante nas costas parece-se com o que os fabricantes chineses costumam fazer na gama média para atrair quem quer um telemóvel que pareça diferente. Pode ser uma carta vencedora no mercado árabe, onde o aspeto vende antes dos números.
+
+Mas a classe em que a Reno trabalha tornou-se muito concorrida, e o Snapdragon 7 Gen 4 sozinho não chega para competir agora que outras empresas espalharam chips mais fortes ao mesmo preço. O sucesso do aparelho será medido pelo preço mais do que por qualquer especificação, e a OPPO ainda não anunciou o preço.
