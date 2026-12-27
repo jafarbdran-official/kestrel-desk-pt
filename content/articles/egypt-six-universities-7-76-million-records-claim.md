@@ -1,12 +1,21 @@
 ---
 title: "Egito: 7,76 milhões de registos de seis universidades públicas, e a pergunta parlamentar certa não é se a fuga é real"
 date: "2026-12-25"
+updated: "2026-12-27"
 category: "Vazamentos de dados"
 slug: "egypt-six-universities-7-76-million-records-claim"
 summary: "Marwa Burayṣ, deputada da Câmara dos Representantes do Egito, apresentou um pedido de informação aos ministros das comunicações e do ensino superior sobre a proteção de dados pessoais em organismos públicos, depois de circularem registos atribuídos a seis universidades públicas, cerca de 7,76 milhões de registos. Afirmou claramente que a exatidão da informação e a dimensão da fuga não foram verificadas."
 cover: "/assets/covers/egypt-six-universities-7-76-million-records-claim.webp"
 tags: ["Egito", "universidades", "dados pessoais", "parlamento", "bases de dados"]
 ---
+
+Atualização, 27 de dezembro de 2026: acrescentámos dois parágrafos sobre o atraso de mais de cinco anos do regulamento da lei de proteção de dados pessoais 151 de 2020, e sobre o facto de a cifra publicada não ter sido contada por ninguém. O endereço e a data de publicação originais mantêm-se.
+
+Essa frase, «não verificados de forma independente», é o mais importante da notícia, porque significa que o número grande que correu as páginas não é resultado de uma investigação mas material em circulação. Quem lê 7,76 milhões supõe que alguém os contou, quando na verdade ninguém os contou ainda. A diferença entre um número anunciado e um verificado não é um detalhe jornalístico, é a diferença entre um incidente gerido e um gerido por boatos.
+
+O contexto que a deputada forneceu torna o assunto mais amplo do que as universidades: a lei de proteção de dados pessoais 151 de 2020 foi publicada, mas o seu regulamento atrasou-se mais de cinco anos embora a lei fixasse um prazo de seis meses, antes de sair pelo decreto 816 de 2025. As instituições viveram assim anos numa situação em que a regra estava anunciada e os detalhes ausentes, em que o funcionário não sabe exatamente o que fazer e o cidadão não sabe o que lhe é devido.
+
+<p>Para comparar, já publicámos sobre <a href="/2026/12/saudi-data-classification-cross-border.html">a classificação de dados na Arábia Saudita</a>, <a href="/2026/12/difc-data-protection-rules-ai.html">as regras de proteção de dados no DIFC</a> e <a href="/2026/12/algeria-telecom-fines-subscriber-files.html">os dados de assinantes na Argélia</a>.</p>
 
 Marwa Burayṣ, deputada da Câmara dos Representantes do Egito, apresentou um pedido de informação aos ministros das comunicações e tecnologias da informação e do ensino superior e investigação científica sobre a eficácia da proteção de dados pessoais nos organismos públicos e sobre se o gasto público em projetos de transformação digital protege realmente as bases de dados — segundo artigos do Al-Masry Al-Youm e do Al-Nahar de 24 de dezembro. O pedido assenta na circulação de registos eletrónicos atribuídos a seis universidades públicas — Cairo, Benha, Kafr El-Sheikh, South Valley, Sadat City e Al-Asher — com um total declarado próximo de 7,76 milhões de registos em 87 tabelas eletrónicas, contendo, segundo o que circula, dados pessoais, académicos e administrativos, entre eles números de identificação nacional, dados de passaporte, telefones e credenciais de acesso a alguns sistemas.
 
