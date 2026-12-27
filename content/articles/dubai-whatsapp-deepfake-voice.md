@@ -1,14 +1,14 @@
 ---
-title: "Dubaï: a voz falsa foi o último elo, e o primeiro foi um alerta da Albânia que ninguém leu"
+title: "Dubai: a voz falsa foi o último elo, e o primeiro foi um alerta da Albânia que ninguém leu"
 date: "2026-12-27"
 category: "Privacidade"
 slug: "dubai-whatsapp-deepfake-voice"
-summary: "Uma residente em Dubaï, Carine El Natour, consultora de relações públicas na cidade há cinco anos, contou que quase perdeu 2.000 dólares depois de receber uma nota de voz da conta de um amigo na China, segundo uma reportagem publicada pelo The National a 24 de dezembro."
+summary: "Uma residente em Dubai, Carine El Natour, consultora de relações públicas na cidade há cinco anos, contou que quase perdeu 2.000 dólares depois de receber uma nota de voz da conta de um amigo na China, segundo uma reportagem publicada pelo The National a 24 de dezembro."
 cover: "/assets/covers/dubai-whatsapp-deepfake-voice.webp"
-tags: ["Emirados", "Dubaï", "WhatsApp", "usurpação de voz", "engenharia social", "criptomoeda"]
+tags: ["Emirados", "Dubai", "WhatsApp", "usurpação de voz", "engenharia social", "criptomoeda"]
 ---
 
-Uma residente em Dubaï, Carine El Natour, consultora de relações públicas na cidade há cinco anos, contou que quase perdeu 2.000 dólares depois de receber uma nota de voz da conta de um amigo na China, segundo uma reportagem publicada pelo The National a 24 de dezembro.
+Uma residente em Dubai, Carine El Natour, consultora de relações públicas na cidade há cinco anos, contou que quase perdeu 2.000 dólares depois de receber uma nota de voz da conta de um amigo na China, segundo uma reportagem publicada pelo The National a 24 de dezembro.
 
 Disse que a voz «soava exatamente como ele», que o amigo contou no chat que a conta bancária tinha sido bloqueada após compras online e que precisava de emprestados 2.000 dólares, que ela ia visitá-lo dentro de semanas e assumiu que ele lhe pagaria pessoalmente, e que «não pensou muito». Depois ele disse que um amigo nos Emirados podia fazer chegar o dinheiro, mudou o plano dizendo que esse amigo não respondia e pediu o envio em criptomoeda. Ela hesitou porque não tem carteira de cripto, mas ele continuou a pressionar, e nesse ponto parou e verificou o pedido por outra via.
 
@@ -26,6 +26,6 @@ A decisão que qualquer utilizador deve tomar, e qualquer responsável de uma em
 
 O que a vítima faz no momento é parar. Parar não é cautela excessiva, é a única medida que funciona contra uma engenharia social feita para contornar o pensamento: um pedido pequeno, uma voz familiar, pressão de tempo e um meio de pagamento sem retorno.
 
-A polícia de Dubaï tem alertado em várias ocasiões contra fraudes com vozes e imagens geradas e pedido ao público que desconfie de pedidos financeiros que chegam por aplicações de mensagens, segundo media emiratitas nos últimos meses.
+A polícia de Dubai tem alertado em várias ocasiões contra fraudes com vozes e imagens geradas e pedido ao público que desconfie de pedidos financeiros que chegam por aplicações de mensagens, segundo media emiratitas nos últimos meses.
 
 O que ainda não sabemos: como foi tomada a conta do amigo em concreto, se se usou uma gravação real ou uma voz totalmente gerada, e se as autoridades abriram investigação. A reportagem descreve o sucedido do ponto de vista da vítima e para aí, e não dá números sobre a dimensão desta vaga nos Emirados nem sobre quantas contas foram atacadas.
