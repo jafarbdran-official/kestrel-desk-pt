@@ -1,0 +1,27 @@
+---
+title: "O Catar e uma manobra cibernética com 197 entidades: o recorde mede a presença, não a preparação"
+date: "2026-12-24"
+category: "Tecnologia"
+slug: "o-catar-e-uma-manobra-cibernetica-com"
+summary: "O Catar entrou no livro Guinness dos recordes pela maior manobra cibernética do mundo, através da décima terceira edição da sua Manobra Cibernética Nacional, organizada pela Agência Nacional de Segurança Cibernética entre 30 de novembro e 5 de dezembro de 2026 sob o tema «Soberania digital», com a participação de cerca de 197 entidades governamentais e não governamentais de 14 setores vitais, segundo o que a Gulf…"
+cover: "/assets/covers/o-catar-e-uma-manobra-cibernetica-com.webp"
+tags: ["Tecnologia"]
+---
+
+O Catar entrou no livro Guinness dos recordes pela maior manobra cibernética do mundo, através da décima terceira edição da sua Manobra Cibernética Nacional, organizada pela Agência Nacional de Segurança Cibernética entre 30 de novembro e 5 de dezembro de 2026 sob o tema «Soberania digital», com a participação de cerca de 197 entidades governamentais e não governamentais de 14 setores vitais, segundo o que a Gulf Times recolheu da agência noticiosa catari e o que o Al-Sharq publicou a 20 de dezembro.
+
+A condição técnica que dá sentido a uma manobra nacional não é o número de participantes mas o que acontece dentro da sala. Um exercício sério precisa de um ambiente isolado que se pareça com os sistemas reais, de cenários injetados nos participantes sem que conheçam os detalhes antecipadamente, e de equipas às quais se pede que executem os seus procedimentos reais e não que respondam a perguntas. Isso significa que a manobra testa procedimentos escritos: se não existem, não há nada a testar, e se existem, o resultado real é onde cederam.
+
+O grupo que pensa que o recorde fala dele precisa de um detalhe pequeno: 197 entidades de 14 setores vitais significa que o exercício cobriu uma parte ampla do setor público e vital, mas não significa que todos os que se ligam a essas entidades participaram. O prestador que gere um centro de chamadas, o empreiteiro que mantém sistemas e a pequena empresa com um contrato público provavelmente não estavam na sala, e são normalmente a entrada não testada. Um exercício nacional que mede apenas as entidades grandes mede metade da imagem.
+
+O segundo grupo que precisa de correção é o leitor que vê «recorde mundial» e entende «proteção». O recorde que o Catar inscreveu é de tamanho, não de resultado, e os textos publicados sobre a manobra falam de 197 entidades, de 14 setores e de ser a maior do mundo, segundo a Gulf Times e o Al-Sharq, sem publicar medidas como o tempo de deteção, o tempo de contenção ou o número de procedimentos que falharam. Essas medidas são as que dizem se a manobra ensinou algo ou juntou nomes.
+
+A decisão do responsável político cabe em três passos. Primeiro, publicar após cada manobra pelo menos três medições: o tempo do primeiro indicador até à escalada, o tempo da escalada até à contenção e a proporção de procedimentos escritos executados com sucesso. Segundo, testar as entidades que não participaram mas tocam infraestrutura vital, ainda que em versão reduzida, porque a cadeia de fornecimento não é um detalhe administrativo. Terceiro, ligar o resultado a uma decisão, ou seja exigir planos corretivos às entidades que falharam um procedimento e acompanhar seis meses depois; caso contrário a manobra é um evento anual sem efeito.
+
+O presidente da Agência Nacional de Segurança Cibernética, o engenheiro Abdulrahman bin Ali al-Farahid al-Malki, disse que a conquista demonstra o nível avançado alcançado pelo Catar, que é um marco nacional e que reflete os esforços coletivos das entidades participantes e a sua cooperação no reforço da preparação, segundo a Gulf Times. É exato no seu lugar, mas é uma afirmação sobre participação e cooperação, não sobre um resultado mensurável, e a diferença entre as duas é a diferença entre um evento bem-sucedido e um sistema melhor.
+
+Uma observação diz respeito a toda a região: os estados do Golfo gastam em cibersegurança como prioridade soberana, e as manobras nacionais tornaram-se parte do calendário anual em mais de um país. Isso é um avanço útil em si, porque uma manobra tira a segurança da sala dos servidores para a sala das decisões. O perigo nesta fase é que o indicador passe a ser o número e o tamanho das manobras e não o que mudou depois, e que a preparação se torne comunicado de imprensa em vez de um processo com indicadores.
+
+A decisão do cidadão ou residente é limitada, mas não é nula. Quando um estado anuncia uma manobra nacional, o significado prático é que setores vitais treinaram uma interrupção possível, o que reduz a probabilidade de a primeira hora de um incidente real ser uma hora de confusão. Não significa que os serviços que uma pessoa usa estejam imunes, nem que os seus dados estejam a salvo, nem que deva mudar algo no seu comportamento. A confiança construída sobre uma manobra constrói-se sobre o que vem depois, não sobre a notícia.
+
+Fica o que não se sabe: os detalhes dos cenários injetados, os catorze setores com nome, os resultados das entidades participantes, se serão publicadas avaliações individuais e se a manobra se repetirá com a mesma escala em 2027. O estabelecido é que a décima terceira edição decorreu de 30 de novembro a 5 de dezembro, que o seu tema foi «Soberania digital», que participaram cerca de 197 entidades de 14 setores e que o Guinness a registou como a maior manobra cibernética do mundo, segundo a Gulf Times e o Al-Sharq.

@@ -1,0 +1,29 @@
+---
+title: "Cinco milhões de clientes e 388.000 trabalhadores: porque a cifra publicada de uma fuga se torna um problema jurídico e não aritmético"
+date: "2026-12-15"
+category: "Vazamentos de dados"
+slug: "cinco-milhoes-de-clientes-e-388-000-trabalhadores"
+summary: "Em 14 de dezembro, o DFIR Wire noticiou que a Australia Post disse que o acesso não autorizado a dois ambientes de teste expôs dados ligados a cerca de cinco milhões de clientes e 388.000 trabalhadores, que a contagem de trabalhadores subiu de 335.000 em 8 de dezembro para 388.000 em 9 de dezembro, que a empresa detetou o incidente em 4 de dezembro e começou os avisos individuais em 8, que o governo confirmou em 9…"
+cover: "/assets/covers/cinco-milhoes-de-clientes-e-388-000-trabalhadores.webp"
+tags: ["Tecnologia", "Vazamentos de dados"]
+---
+
+Em 14 de dezembro, o DFIR Wire noticiou que a Australia Post disse que o acesso não autorizado a dois ambientes de teste expôs dados ligados a cerca de cinco milhões de clientes e 388.000 trabalhadores, que a contagem de trabalhadores subiu de 335.000 em 8 de dezembro para 388.000 em 9 de dezembro, que a empresa detetou o incidente em 4 de dezembro e começou os avisos individuais em 8, que o governo confirmou em 9 uma investigação ao cumprimento das obrigações de notificação, e que o Gabinete do Comissário de Informação da Austrália foi notificado, enquanto um projeto de lei apresentado em agosto de 2026 propõe notificação obrigatória em 72 horas.
+
+A história costuma ler-se como um número grande, mas o que importa é o número que se move. Entre 8 e 9 de dezembro a contagem de trabalhadores afetados mudou em 53.000, não porque o incidente cresceu mas porque a investigação avançou. Essa é a forma natural de qualquer incidente: a primeira cifra é uma estimativa feita sobre uma amostra e registos incompletos, depois corrigida para cima. O problema é que o público e o regulador não leem uma correção como progresso do conhecimento. Leem-na como ocultação na primeira declaração.
+
+A condição técnica por trás da estimativa é que contar pessoas afetadas não é um exercício de leitura mas uma reconstrução. Uma organização precisa de saber que registos estavam no ambiente afetado, a quem pertence cada um, e se esse registo é de um cliente atual, antigo cliente, prestador ou ex-funcionário. Nenhum sistema único responde a isso, e os sistemas envolvidos nem sempre coincidem. Por isso qualquer cifra publicada no primeiro dia é uma cifra sobre um âmbito conhecido, não sobre o âmbito completo.
+
+Uma pergunta sobre o próprio ambiente de teste, e não sobre o número, é justificada. Porque é que um ambiente de teste guarda dados reais de milhões de clientes? A resposta habitual é que testar exige dados realistas e mascarar leva tempo. Essa resposta é tecnicamente verdadeira e organizacionalmente inaceitável, porque o efeito de testar com dados reais é que o ambiente de teste se torna uma cópia da empresa sem a proteção da empresa. A diferença entre "testamos com dados reais" e "testamos com dados mascarados" é a diferença entre um risco conhecido e um risco nunca assumido.
+
+O grupo esquecido aqui são os trabalhadores, 388.000, cerca de um oitavo da cifra de clientes. Os dados de funcionários não são dados de conta mas dados de identidade, emprego e folha de pagamento, e podem incluir detalhes nunca dados aos clientes. Um ex-funcionário que saiu há anos não sabe que os seus dados estavam num ambiente de teste, não segue as notícias da empresa, e pode não receber aviso porque a morada mudou.
+
+Pode acrescentar-se o que isto significa concretamente para os trabalhadores. Os dados de funcionários são recolhidos por uma razão funcional e deviam viver no sistema de recursos humanos, não num ambiente de teste. A sua presença ali significa que foram copiados por alguma razão, talvez para testar um sistema ou uma migração antiga. Esse tipo de cópia deixa um rasto permanente: uma cópia que vive num ambiente que a equipa de RH não possui, não conhece e não pode apagar, o que por si só merece uma pergunta em qualquer investigação.
+
+A decisão para a organização diz respeito ao ofício da divulgação antes da sua tecnologia. Primeiro, anunciar um intervalo e uma data em vez de um número único: "entre quatro e cinco milhões, e atualizaremos nesta data", o que protege a credibilidade melhor do que uma cifra precisa corrigida um dia depois. Segundo, enviar avisos por vagas à medida que os factos se confirmam, em vez de esperar pelo quadro completo. Terceiro, aceitar que a investigação regulatória faz parte do incidente e não vem depois, e que prepará-la começa no primeiro dia reunindo o que será perguntado: que registos, quem aprovou a sua presença ali e quando se soube.
+
+O ângulo regulatório merece uma pausa, porque o projeto de lei muda a aritmética. Se a notificação passar a ser obrigatória em 72 horas, uma organização não terá tempo para concluir a investigação e terá de comunicar um âmbito estimado ao terceiro dia. A preparação real não é redigir um comunicado mas construir a capacidade de estimar o âmbito depressa: um registo central de quem detém que dados, e a capacidade de saber o que estava num dado ambiente numa dada data. Quem não tiver essa capacidade comunicará tarde ou comunicará mal.
+
+O que não se sabe deve ser dito: a empresa não detalhou os tipos de dados por grupo, nem como o atacante entrou nos dois ambientes de teste, nem se os dados foram oferecidos para venda, nem quando fechará a investigação regulatória. O que está estabelecido é que cinco milhões de clientes e 388.000 trabalhadores estão dentro de um mesmo incidente, que a cifra mudou num dia, e que a pergunta que decide o custo não é o tamanho da fuga mas se a notificação foi feita bem e a tempo, que é o que o regulador está agora a medir.
+
+Tradução automática; não revisada por um editor. A versão em árabe é a de referência.

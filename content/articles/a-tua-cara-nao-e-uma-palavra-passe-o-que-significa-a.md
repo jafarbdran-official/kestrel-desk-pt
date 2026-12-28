@@ -1,0 +1,31 @@
+---
+title: "A tua cara não é uma palavra-passe: o que significa a fuga de imagens de pele na japonesa Kose"
+date: "2026-12-16"
+category: "Privacidade"
+slug: "a-tua-cara-nao-e-uma-palavra-passe-o-que-significa-a"
+summary: "Em 15 de dezembro, a empresa japonesa de cosmética Kose disse que o seu serviço online de aconselhamento sobre cuidados da pele tinha sido acedido sem autorização e que saíram imagens dos rostos de várias utilizadoras, segundo o The Straits Times e a agência Anadolu."
+cover: "/assets/covers/a-tua-cara-nao-e-uma-palavra-passe-o-que-significa-a.webp"
+tags: ["Tecnologia", "Privacidade"]
+---
+
+Em 15 de dezembro, a empresa japonesa de cosmética Kose disse que o seu serviço online de aconselhamento sobre cuidados da pele tinha sido acedido sem autorização e que saíram imagens dos rostos de várias utilizadoras, segundo o The Straits Times e a agência Anadolu. O jornal noticiou que o incidente afetou cerca de 5.700 registos de clientes, incluindo endereços de e-mail, nomes, telefones e moradas, e que cerca de 2.958 pessoas tiveram imagens faciais divulgadas. O Nikkei noticiou que os registos incluíam também resultados de análises de pele.
+
+A história é pequena em número e grande em espécie, porque o que saiu aqui não é algo que se possa mudar. Quem teve um e-mail divulgado muda uma palavra-passe; quem teve um cartão divulgado cancela-o; quem teve a imagem do rosto divulgada não tem nenhuma ação que a recupere. É essa a diferença a perceber antes de qualquer conversa sobre «dados pessoais»: uma imagem não é um campo numa base de dados, mas um identificador permanente utilizável anos depois, para se fazer passar por outra pessoa, para atacar de forma dirigida, ou para construir um processo sobre uma condição de pele que a sua dona nunca contou a ninguém.
+
+A condição técnica que tornou esta fuga possível é a natureza do serviço. O aconselhamento online sobre cuidados da pele não é uma loja; é um serviço que precisa que a utilizadora envie uma fotografia nítida do rosto, responda a perguntas sobre a pele e receba uma análise. Isso significa que o sistema recolhe imagens de alta resolução e dados de saúde de certo tipo, que um retalhista comum nem precisa nem pede. Quando um serviço assim é construído como um extra de marketing de um site de comércio eletrónico, muitas vezes não recebe o nível de proteção que dados desta natureza merecem.
+
+Uma questão diz respeito a quem constrói estes serviços. Um serviço de consulta sobre a pele é normalmente construído como uma pequena aplicação web aparafusada a uma plataforma de comércio eletrónico existente e contratada a um fornecedor externo. Isso significa que a marca pode não saber exatamente onde estão guardadas as imagens, quem lhes pode chegar ou durante quanto tempo são conservadas, quando é a marca a parte que os clientes e o regulador vão interrogar. Isto repete-se em cada serviço digital acrescentado à pressa porque um concorrente acrescentou um.
+
+As pessoas expostas não são todas as clientes da empresa, mas as que usaram a consulta e enviaram a fotografia. É um grupo mais estreito e mais sensível: pessoas com uma questão sobre a pele, algumas das quais podem ter uma condição que não querem que se saiba. A qualificação correta destes dados não é «dados de cliente», mas «dados de saúde com uma imagem», e essa qualificação muda as obrigações legais tanto na Europa como no Japão.
+
+Há uma diferença entre uma fotografia divulgada comum e uma tirada para análise. Uma imagem enviada para uma consulta é captada num ângulo e com uma luz determinados, porque é exigida para a análise de pele, e pode ser acompanhada de perguntas sobre o historial médico da pele. Isso aproxima-a de um processo clínico fotografado e não de uma foto casual, e torna o seu valor para quem procura fazer-se passar por outra pessoa ou pressionar maior do que o de uma imagem publicada numa rede social, porque o seu contexto diz que a dona procurava tratamento.
+
+A decisão para a empresa não é sobre o aviso, mas sobre a conceção do serviço. A primeira é que as imagens sejam guardadas separadas da base de dados de clientes e apagadas quando a finalidade termina, em vez de conservadas para registo. A segunda é que o acesso fique limitado a um pequeno número de trabalhadores e totalmente registado. A terceira é que os traços faciais sejam mascarados em qualquer análise automática que não precise da imagem completa. A quarta é aceitar que um serviço de beleza que recolhe fotografias é na verdade um serviço de saúde, e que tratá-lo como uma campanha de marketing é a raiz do problema.
+
+A divulgação merece uma pausa. A empresa anunciou o incidente e especificou os tipos de dados e o número de registos, o que é melhor do que o silêncio. Mas a pergunta que importa a quem enviou uma fotografia não é o número, mas o que pode acontecer agora à imagem: se foi vendida, publicada ou usada para treinar sistemas de análise. Essas perguntas não são respondidas por um comunicado, mas por um compromisso escrito sobre o destino dos ficheiros depois do incidente.
+
+O que uma utilizadora deve fazer é limitado mas útil. A primeira é parar de enviar mais imagens a qualquer serviço que não explique como as guarda e quando as apaga. A segunda é tratar como suspeita qualquer mensagem que mencione uma análise de pele ou o resultado de uma consulta, porque quem leu o ficheiro sabe que existe um registo. A terceira é saber que a imagem sozinha pode bastar para construir uma mensagem convincente, e que desmenti-la depois de uma fuga é impossível, o que é razão suficiente para não a enviar a um serviço que não precisa dela a sério.
+
+O que não se sabe deve ser dito: a empresa não revelou como se chegou ao serviço nem quanto tempo durou o acesso, se as imagens foram copiadas ou oferecidas para venda, nem se os dados da análise estavam ligados a nomes. O que está estabelecido é que um serviço de beleza recolheu imagens faciais e dados de pele, que saíram cerca de três mil imagens, e que a lição mais ampla é que o pior que se pode perder é o que não se pode mudar, e que qualquer serviço que peça uma fotografia da tua cara deve ser tratado como um que guarda um processo clínico.
+
+Mais neste site: a fuga na Yodobashi, o incidente do banco Artea e a fuga da plataforma Yotpo.

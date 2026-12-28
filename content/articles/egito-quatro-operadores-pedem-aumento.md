@@ -1,0 +1,25 @@
+---
+title: "Egito: quatro operadores pedem aumento de preços, e o relatório de qualidade diz que a diferença entre eles está nos bairros, não na média"
+date: "2026-12-23"
+category: "Tecnologia"
+slug: "egito-quatro-operadores-pedem-aumento"
+summary: "Os quatro operadores móveis do Egito, Vodafone Egypt, Orange Egypt, e& Egypt e WE, apresentaram pedidos à Autoridade Nacional de Regulação das Telecomunicações para aprovar um aumento dos preços dos serviços de telecomunicações e internet, alegando a subida dos custos operacionais, segundo uma reportagem publicada pela Liners a 21 de dezembro."
+cover: "/assets/covers/egito-quatro-operadores-pedem-aumento.webp"
+tags: ["Tecnologia"]
+---
+
+Os quatro operadores móveis do Egito, Vodafone Egypt, Orange Egypt, e& Egypt e WE, apresentaram pedidos à Autoridade Nacional de Regulação das Telecomunicações para aprovar um aumento dos preços dos serviços de telecomunicações e internet, alegando a subida dos custos operacionais, segundo uma reportagem publicada pela Liners a 21 de dezembro. O site citou uma fonte responsável da autoridade dizendo que é cedo para julgar os pedidos, que não há data marcada para um anúncio e que a subida dos custos operacionais não implica automaticamente um aumento imediato dos preços ao consumidor.
+
+A condição técnica por trás destes pedidos não é uma negociação comercial mas uma fatura de energia. As redes, as torres e os centros de dados precisam de eletricidade contínua, e os preços dos produtos petrolíferos subiram cerca de 10 por cento a partir de 9 de dezembro, segundo o que a Liners recolheu dos pedidos. O responsável de assuntos externos da Vodafone Egypt, Ayman El-Saadany, disse que os quatro operadores apresentaram pedidos de ajuste tarifário e aguardam a aprovação da autoridade antes de aplicar qualquer mudança, atribuindo-o à subida dos preços do combustível, do gás e da eletricidade, além dos custos operacionais e de importação.
+
+O grupo que acredita que o assunto diz apenas respeito à sua fatura é o que precisa de ler outro relatório publicado no mesmo mês. A 15 de dezembro a autoridade publicou os resultados das suas medições de qualidade das redes móveis do terceiro trimestre, segundo os quais a WE registou a maior velocidade média de download com 82 megabits por segundo, contra 76 no segundo trimestre; a Vodafone ficou em segundo com 70 depois de 66; a Etisalat com 67 depois de 62; e a Orange em quarto com 52 depois de 49, segundo a Daily News Egypt. Os números melhoraram para todos, e essa é a boa notícia.
+
+O número que importa ao assinante não é, porém, a média nacional mas a contagem de zonas onde a rede falhou os seus indicadores de qualidade, de 119 zonas medidas. Segundo o mesmo relatório, a Etisalat não teve nenhuma zona afetada, contra uma no segundo trimestre; a WE teve uma, contra nenhuma; a Orange cinco, contra quatro; e a Vodafone nove, contra quinze. A melhoria da média não significa portanto que o problema acabou, significa que se concentra em zonas concretas, e um assinante numa delas paga o mesmo preço que um assinante numa zona sã.
+
+Aqui a pergunta para quem decide na autoridade torna-se clara: aprovar um aumento sem condição de qualidade, ou ligá-lo a um critério mensurável? A tarifa é uma decisão aplicada a todos, enquanto a qualidade se mede por bairros, e quem paga o aumento numa zona com falhas repetidas paga por algo que não lhe chegou. A própria autoridade detém os dados de medição, o que significa que pode exigir em vez de esperar.
+
+A decisão do assinante é mais simples e mais rápida. Primeira: leia o resultado da sua zona no relatório da autoridade, não a média nacional, porque a média esconde a diferença em que vive. Segunda: saiba que transferir o número entre operadores é permitido e mantém o mesmo número, como também registou o relatório trimestral, pelo que o mercado não pune quem muda. Terceira: não assuma que o aumento vai acontecer, a decisão não foi tomada e a autoridade diz que mais custos não significam um aumento automático.
+
+Há uma observação que é económica mais do que técnica. Quando o maior item do custo da rede é a eletricidade e o combustível, qualquer discurso sobre «eficiência de recursos» fica limitado se não tocar na própria fonte de energia: geração no local, contratos de energia ou conversão de torres para fontes mais baratas. Comparar o pedido de aumento com os preços do combustível não é portanto uma desculpa, mas também não é uma solução, porque transfere o custo para o assinante sem mudar a sua estrutura.
+
+Fica o que não se sabe: o tamanho do aumento pedido, se cobre chamadas e dados em conjunto ou apenas um deles, quando virá a decisão, se será ligada a algum compromisso escrito de qualidade e se as zonas onde as redes falharam serão excluídas de qualquer aumento. O estabelecido é que os quatro pedidos foram apresentados e os seus autores aguardam a decisão da autoridade, que os preços dos produtos petrolíferos subiram cerca de 10 por cento a 9 de dezembro, e que o relatório do terceiro trimestre mostrou melhorias nas velocidades médias dos quatro operadores e uma dispersão de zero a nove no número de zonas afetadas.

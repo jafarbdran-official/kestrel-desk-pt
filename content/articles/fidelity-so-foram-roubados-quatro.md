@@ -1,0 +1,25 @@
+---
+title: "Fidelity: só foram roubados quatro campos, e são exatamente os que um burlão precisa para a primeira chamada"
+date: "2026-12-24"
+category: "Vazamentos de dados"
+slug: "fidelity-so-foram-roubados-quatro"
+summary: "A Fidelity International informou os seus clientes na manhã de quarta-feira, 23 de dezembro, de que um terceiro não autorizado obteve dados pessoais de alguns clientes do seu negócio de investimento pessoal no Reino Unido, segundo o que o The Guardian e o The Independent publicaram no mesmo dia. Os campos obtidos pelo terceiro são quatro: nome, endereço de correio eletrónico, data de nascimento e código postal."
+cover: "/assets/covers/fidelity-so-foram-roubados-quatro.webp"
+tags: ["Tecnologia", "Vazamentos de dados"]
+---
+
+A condição técnica que tornou o incidente possível não é uma violação do sistema do dinheiro mas de uma plataforma que a empresa usa para escrever aos clientes. A empresa disse que o terceiro chegou aos dados através de uma plataforma que usa para enviar correio eletrónico aos clientes, que removeu o acesso não autorizado de imediato, que a plataforma é distinta das que gerem as contas e os investimentos, e que o dinheiro e os investimentos dos clientes estão «seguros». Essa distinção é correta do lado da empresa, mas não torna o incidente pequeno do lado do cliente.
+
+O grupo que pensa estar afetado e não está merece esclarecimento primeiro, porque apressar o tranquilizar e apressar o alarmar são ambos erros. O incidente diz respeito a clientes do negócio de investimento pessoal no Reino Unido, ou seja contas como ISA, SIPP e contas de investimento gerais, segundo o The Independent. Os clientes do negócio de poupança-reforma em contexto laboral, isto é, pensões ligadas a empregadores, e os da plataforma de consultores não foram afetados, segundo a empresa. A firma tem 1,7 milhões de clientes no Reino Unido, mas esse número não é o dos afetados, porque a unidade atingida é apenas uma parte da operação britânica e o número real é menor.
+
+O segundo grupo que deve ler a notícia com seriedade é o que diz «sem palavras-passe nem dados de cartões, não há risco». Os quatro campos roubados não são aleatórios: nome, data de nascimento e código postal são exatamente o que se pede em qualquer verificação telefónica, e o endereço de correio é o canal por onde chega uma mensagem de «confirmação» com uma ligação. O que escapou é portanto o primeiro kit de verificação, não os dados da conta, e essa é a diferença entre um roubo que se fecha com uma palavra-passe nova e um roubo que se usa numa chamada.
+
+A decisão da empresa, que já começou a executar, tem de ser clara na formulação e não apenas na intenção. A orientação habitual, «tenha cuidado com mensagens suspeitas», não ajuda um cliente que não sabe como é uma mensagem real da Fidelity. A alternativa é uma frase concreta: a firma nunca pedirá a sua palavra-passe nem um código de verificação por telefone ou correio, e quem ligar a pedir qualquer um deles deve ser desligado e o cliente deve ligar para o número impresso no extrato ou na aplicação. Essa frase tem de chegar por correio e na aplicação ao mesmo tempo, não numa página de perguntas frequentes.
+
+A decisão do cliente é mais simples: não conclua nenhuma conversa de verificação que tenha começado com um pedido da outra parte. Faça você a chamada para um número que já conhece e não use um número que chegou numa mensagem. Use a aplicação da firma se a tiver, porque uma aplicação não pode ser imitada por uma ligação. E se é cliente de investimento pessoal e não recebeu aviso, pergunte à empresa antes de assumir que está fora da lista, porque os avisos vão para o mesmo endereço de correio que pode ser antigo ou estar na pasta de lixo.
+
+Algo explica porque estes incidentes se repetem em prestadores de serviços financeiros: os dados dos clientes estão em mais de um sistema, e mais de um sistema precisa de um nome, um correio e uma data de nascimento para funcionar. A plataforma de correio precisa do nome e do endereço para enviar, e por vezes da data de nascimento e do código postal para segmentar ou para cumprir. Um sistema que «não toca no dinheiro» acumula assim dados suficientes para imitar a empresa perante o próprio cliente.
+
+O contexto faz do incidente parte de uma vaga que atingiu várias instituições britânicas no mesmo período, como descreveu o The Independent. O significado prático dessa ordem é que um cliente que receba uma mensagem «de uma instituição financeira» neste período deve assumir que o seu nome e data de nascimento podem ser conhecidos de quem envia, e deve verificar o canal e não o conteúdo.
+
+Fica o que não se sabe: o número de clientes afetados, quando ocorreu a violação e quanto durou, quem é o terceiro, se os reguladores britânicos foram notificados e se será oferecida monitorização de crédito. O estabelecido é que os campos roubados são quatro, que a unidade afetada é o investimento pessoal no Reino Unido, que as pensões laborais e a plataforma de consultores não foram afetadas, e que a empresa diz que o dinheiro e os investimentos estão seguros e o acesso foi removido.

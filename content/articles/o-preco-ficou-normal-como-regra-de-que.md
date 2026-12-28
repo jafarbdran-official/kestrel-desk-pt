@@ -1,0 +1,35 @@
+---
+title: "O preço ficou normal: como a regra de que se é barato demais é fraude deixou de valer"
+date: "2026-12-20"
+category: "Privacidade"
+slug: "o-preco-ficou-normal-como-regra-de-que"
+summary: "Em 15 de dezembro, o jornal Gulf News citou Ahmed Ahli, diretor do departamento de proteção do consumidor da Autoridade de Proteção do Consumidor e Comércio Justo do Dubai, dizendo que um preço de aparência normal já não garante que a oferta seja real, porque os burlões se adaptaram à regra antiga. Acrescentou: «Costumamos dizer que, se algo parece bom demais, provavelmente é, mas os burlões adaptam-se."
+cover: "/assets/covers/o-preco-ficou-normal-como-regra-de-que.webp"
+tags: ["Tecnologia", "Privacidade"]
+---
+
+Em 15 de dezembro, o jornal Gulf News citou Ahmed Ahli, diretor do departamento de proteção do consumidor da Autoridade de Proteção do Consumidor e Comércio Justo do Dubai, dizendo que um preço de aparência normal já não garante que a oferta seja real, porque os burlões se adaptaram à regra antiga. Acrescentou: «Costumamos dizer que, se algo parece bom demais, provavelmente é, mas os burlões adaptam-se. Agora podem apresentar um preço que parece normal porque sabem que preços invulgarmente baixos fazem as pessoas desconfiar».
+
+A ideia que merece atenção é que esta frase anula um conselho com vinte anos. Tudo o que as pessoas aprenderam sobre comprar em segurança assentava na anomalia: um preço muito abaixo do mercado, uma oferta que termina numa hora ou um vendedor que não existe. Quando o preço se torna normal, não fica na oferta nada que chame a atenção, e a única decisão disponível é verificar a identidade do vendedor e não o seu número.
+
+A condição técnica que o tornou possível foi dita pelo próprio responsável: a inteligência artificial facilitou a produção de cópias convincentes de sites legítimos. A página falsa já não se descobre por um erro ortográfico ou um design pobre; pode ser uma cópia de um site real com as suas imagens e textos. Por isso o conselho «olha para o aspeto do site» perdeu valor, e o que funciona é «olha para o endereço completo na barra do navegador antes de escrever os dados do cartão».
+
+O grupo exposto não é o ganancioso, é o apressado. Os métodos que o responsável mencionou aparecem em momentos de pressão concretos: um seguro prestes a expirar, uma viagem de família a ser planeada, um carro anunciado a preço razoável ou um bilhete para um evento esperado. Num dos métodos, os burlões copiam um anúncio real de carro e pedem um sinal para o reservar antes de o comprador o ver. A pressão aqui não é ganância mas medo de perder algo, e é um motor mais forte.
+
+O sinal prático mais claro não está no anúncio mas no destino do dinheiro. Segundo o jornal, o responsável aconselhou quem trata com um estabelecimento licenciado a confirmar que o dinheiro vai para a conta da empresa e não para a de um funcionário ou outra pessoa. É um detalhe pequeno que denuncia a maioria dos casos: a empresa real tem conta comercial, e o burlão pede uma transferência para uma pessoa, para uma carteira ou para um link de pagamento sem o nome do negócio.
+
+A ferramenta que mencionou para verificar está ao alcance de todos: o portal Invest in Dubai, que permite confirmar o nome comercial do estabelecimento, os dados de contacto, a localização do escritório e as atividades licenciadas. É um passo que leva minutos, e é a diferença entre comprar a uma empresa existente e comprar a um número de telefone. O responsável aconselhou quem sofre pressão de tempo a tirar «dez minutos adicionais» para verificar antes de pagar, uma frase que merece ser ensinada porque transforma o conselho geral em procedimento.
+
+Há dois mercados mencionados concretamente no aviso e que merecem detalhe. O primeiro, o aluguer de casas e chalés de férias, onde aparecem anúncios falsos geridos de fora do país através de sites, redes sociais e WhatsApp, e quando o operador está no estrangeiro recuperar o dinheiro torna-se mais difícil. O segundo, os bilhetes de eventos, onde o responsável disse que os códigos QR podem ser copiados ou substituídos e que viram bilhetes reais vendidos a mais de uma pessoa. Ou seja, o próprio bilhete autêntico pode não valer nada se o comprarem dois.
+
+O responsável disse que quem suspeitar depois de pagar ou depois de partilhar os dados do cartão deve congelar o cartão de imediato e guardar faturas, capturas de ecrã, mensagens, detalhes da transferência e endereços de sites. Essa lista não é uma formalidade administrativa, é o material sobre o qual se constrói a queixa. A regra prática é o utilizador tirar a captura antes de fechar a página, porque a página falsa costuma ser retirada poucas horas depois.
+
+A diferença entre os dois tipos de queixa importa. Segundo o jornal, quando a queixa é contra um estabelecimento licenciado no Dubai, a proteção do consumidor pode contactar a empresa e ajudar o consumidor a recuperar o seu direito, enquanto os casos com pessoas desconhecidas ou operadores fora do país se tornam mais difíceis e podem exigir auto de polícia e procedimentos legais mais longos. Isto significa que verificar a licença antes de pagar não é só proteção contra a burla: é o que determina se existe um direito a reclamar.
+
+O relatório acrescentou que o número da autoridade de proteção do consumidor é 600 545 555, que a queixa se apresenta em consumerrights.gov.ae, que o serviço é gratuito e que a autoridade não pede dados bancários, pagamento ou descarregar uma aplicação. Esta última frase merece atenção, porque significa que qualquer chamada que se apresente como proteção do consumidor e peça dados de cartão é ela própria uma burla, um padrão que se repete depois de cada campanha de sensibilização.
+
+A decisão de que um residente no Dubai ou em qualquer cidade do Golfo precisa resume-se em cinco passos. O primeiro: verificar a atividade comercial num portal oficial antes de pagar, não depois da queixa. O segundo: pagar a uma conta de empresa e recusar qualquer pedido de transferência para uma pessoa. O terceiro: ler o endereço completo do site, não o seu nome visível. O quarto: guardar as provas antes de sair da página. O quinto: começar pelo cartão e não pela queixa: o congelamento trava a perda, a queixa persegue-a.
+
+O segundo grupo esquecido é a empresa real cuja identidade é usurpada. O burlão que copia um anúncio de carro ou um site de aluguer não prejudica só o comprador, prejudica o negócio cujo nome e imagens usou, e deixa-o a enfrentar queixas que não lhe dizem respeito. A instituição que não vigia o uso da sua marca em anúncios só costuma saber que o seu nome é usado depois de alguém se queixar.
+
+O que não se sabe: quantas pessoas pagaram realmente na época de saldos, se foram detidas redes organizadas e se as plataformas publicitárias são obrigadas a verificar o anunciante. O que está assente é que o responsável oficial no Dubai disse que o preço normal deixou de ser indicador, que a verificação deve passar da oferta para o vendedor, que o dinheiro deve ir para uma empresa e que a queixa sozinha não devolve o que foi pago.

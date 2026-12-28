@@ -1,0 +1,37 @@
+---
+title: "Multa de 102 900 libras a um conselho de saúde escocês: a lista que custou 4,7 terabytes"
+date: "2026-12-20"
+category: "Privacidade"
+slug: "multa-de-102-900-libras-a-um-conselho-de-saude-escoces"
+summary: "A 16 de dezembro, o gabinete do comissário britânico para a informação anunciou uma multa de 102 900 libras ao conselho de saúde NHS Dumfries and Galloway, na Escócia, depois de concluir que violou os artigos 5.º e 32.º da lei britânica de proteção de dados, segundo o comunicado do gabinete que a revista Infosecurity noticiou no dia seguinte e uma reportagem da BBC no dia 18."
+cover: "/assets/covers/multa-de-102-900-libras-a-um-conselho-de-saude-escoces.webp"
+tags: ["Tecnologia", "Privacidade"]
+---
+
+A 16 de dezembro, o gabinete do comissário britânico para a informação anunciou uma multa de 102 900 libras ao conselho de saúde NHS Dumfries and Galloway, na Escócia, depois de concluir que violou os artigos 5.º e 32.º da lei britânica de proteção de dados, segundo o comunicado do gabinete que a revista Infosecurity noticiou no dia seguinte e uma reportagem da BBC no dia 18. O gabinete disse que os dados roubados pertencem a pelo menos 474 741 pessoas, entre elas cerca de oitenta mil falecidas, e que o volume chegou a 4,7 terabytes.
+
+A história começa em fevereiro de 2024, quando a Agência Nacional contra o Crime avisou o conselho de que a sua rede estava a sofrer uma intrusão ativa. Segundo o aviso de multa citado pela revista, o atacante criou uma sessão VPN a partir de um endereço externo com credenciais válidas de uma conta «que não devia ter podido aceder à rede». Depois moveu-se pela rede, comprometeu várias contas com permissões de administrador de domínio, usou a ferramenta AnyDesk para passar entre discos, comprimiu e reuniu os dados e exportou-os para uma conta de armazenamento na nuvem.
+
+A primeira frase dessa descrição é a chave de todo o incidente: credenciais válidas. Não houve uma palavra-passe quebrada nesse momento, nem a exploração de uma falha num sistema exposto à internet, mas uma conta existente, uma palavra-passe que funcionava e um direito de acesso que não devia existir. Por isso qualquer ferramenta que deteta «software malicioso» teria visto algo legítimo, e qualquer firewall uma ligação permitida. A deteção, neste caso, não vem de uma assinatura mas de uma pergunta: porque lê esta conta tudo isto?
+
+O segundo incidente ocorreu a 14 de março, quando o conselho detetou uma tentativa de aceder à base de dados do Active Directory e de a copiar, um método conhecido como «despejo NTDS», usado para roubar credenciais e quebrar palavras-passe depois. O gabinete considerou provável que o segundo atacante tenha obtido acesso privilegiado com as credenciais roubadas no primeiro incidente, e que tenha exportado a base para quebrar palavras-passe fora da rede. O ataque foi mais tarde ligado ao grupo de extorsão INC.
+
+A lista publicada pelo gabinete é a parte que merece ser lida como lista de verificação e não como libelo. Palavras-passe: o mínimo era de cinco caracteres, o recomendado dez, não havia uma lista que bloqueasse palavras-passe comuns ou já divulgadas, não havia aviso aos funcionários e o tempo de bloqueio da conta após tentativas falhadas não era suficiente. Autenticação multifator: não estava ativa para o acesso remoto nem para as contas privilegiadas. Permissões: o princípio do menor privilégio não era aplicado, e havia funcionários com direitos de acesso além das suas funções. Vigilância: não havia um sistema que distinguisse padrões de acesso invulgares, o uso indevido de credenciais ou a transferência massiva de dados, e o alerta automático era «limitado ou ausente».
+
+Esses quatro pontos não são inovações de segurança mas quatro medidas conhecidas e relativamente baratas. A observação mais importante é que a ausência conjunta delas transformou uma única conta válida em 4,7 terabytes. Uma palavra-passe de cinco caracteres torna a conta adivinhável, a falta de autenticação multifator torna a palavra-passe suficiente, a amplitude de permissões torna grande a conta pequena, e a falta de vigilância torna tudo isso silencioso durante mais de sete dias depois de um aviso explícito de uma agência governamental.
+
+A cronologia da deteção merece uma pausa, porque descreve uma falha na leitura de um aviso. A agência nacional avisou em fevereiro e, mesmo assim, a atividade continuou mais de uma semana sem ser detetada, e depois repetiu-se em março. Dizer que «a vigilância não era suficiente» soa a frase administrativa, mas o seu significado prático é que a organização funcionava sem sentidos: nada na rede avisava ninguém de que uma conta estava a ler o que não costuma ler.
+
+A própria multa merece ser decomposta, porque o seu número pode ser lido mal. Segundo a BBC, a gravidade das infrações foi estimada em 70 por cento, o ponto de partida chegou a 490 mil libras, depois foi reduzido 30 por cento em reconhecimento das medidas tomadas após o ataque, depois mais porque uma multa a um organismo público pode traduzir-se em cortes em serviços essenciais, e outra vez por causa da resolução antecipada, até chegar ao valor final de 102 900 libras, que foi pago na totalidade.
+
+Isso significa que a multa não mede o dano, mas a capacidade de pagamento da entidade. Um conselho de saúde cuja multa foi reduzida quatro vezes porque o seu orçamento é limitado é ao mesmo tempo a entidade que guarda processos de saúde mental, saúde sexual e testes genéticos de centenas de milhares de pessoas. É uma contradição estrutural da regulação europeia e britânica: a multa é uma ferramenta medida pela capacidade financeira, e o dano mede-se na pessoa.
+
+A decisão de que o conselho de uma instituição de saúde precisa não é técnica mas orçamental. Os quatro pontos precisam de financiamento, e a sua ordem precisa de uma decisão. O primeiro a financiar é a autenticação multifator no acesso remoto e nas contas privilegiadas, porque é a medida que trava o pior cenário: uma palavra-passe roubada fica sem valor. O segundo, a vigilância, porque é a única coisa que deteta o uso de credenciais válidas. O terceiro, reduzir as permissões, que é o mais difícil porque choca com o conforto dos funcionários. O quarto, a política de palavras-passe, que é o mais barato e o mais lento a produzir efeito.
+
+Há uma lição sobre dados que não estavam no seu lugar. O que foi roubado não eram apenas processos de doentes, mas também dados que o conselho guardava para a National Records of Scotland, e que incluem nascimentos, óbitos, casamentos, uniões civis, divórcios e interrupções de gravidez. Ou seja, a entidade que sofre o incidente não é sempre a que possui os dados, e guardar dados de outra entidade duplica a responsabilidade sem duplicar automaticamente a proteção.
+
+O que não se sabe: o número exato de afetados, porque o gabinete disse que o conselho não conseguiu determiná-lo, o destino dos dados publicados na dark web, e se serão impostas medidas adicionais. O que está estabelecido é que uma conta válida sem autenticação multifator abriu a porta, que quatro medidas conhecidas estavam ausentes, que a sanção final é muito menor do que o dano, e que a lição que o gabinete dirigiu aos setores da saúde, da educação e da administração local é que estas medidas não são opcionais.
+
+Mais neste site: as oito falhas do MiCollab, o backdoor dos roteadores e o gateway LiteLLM.
+
+Também em árabe: النسخة العربية.

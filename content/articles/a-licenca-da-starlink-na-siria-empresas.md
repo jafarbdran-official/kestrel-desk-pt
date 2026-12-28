@@ -1,0 +1,31 @@
+---
+title: "A licença da Starlink na Síria: empresas primeiro, particulares depois de um ano, e 30 dias para contas registadas no estrangeiro"
+date: "2026-12-22"
+category: "Tecnologia"
+slug: "a-licenca-da-starlink-na-siria-empresas"
+summary: "A Autoridade Reguladora das Comunicações e Correios da Síria assinou na terça-feira 15 de dezembro uma licença que permite à SpaceX fornecer internet por satélite Starlink em todo o território sírio por terra, mar e ar, segundo um comunicado do Ministério das Comunicações e Tecnologia divulgado pela agência SANA e coberto pela Enab Baladi no mesmo dia."
+cover: "/assets/covers/a-licenca-da-starlink-na-siria-empresas.webp"
+tags: ["Tecnologia"]
+---
+
+A Autoridade Reguladora das Comunicações e Correios da Síria assinou na terça-feira 15 de dezembro uma licença que permite à SpaceX fornecer internet por satélite Starlink em todo o território sírio por terra, mar e ar, segundo um comunicado do Ministério das Comunicações e Tecnologia divulgado pela agência SANA e coberto pela Enab Baladi no mesmo dia. O ministério disse que as novas subscrições da primeira fase estariam disponíveis "para instituições, empresas e titulares de registos comerciais ou profissionais exclusivamente", que esta fase deverá começar cerca de três meses após receber a licença, e que a internet doméstica para particulares está "em estudo" após um ano da licença.
+
+A ideia que merece pausa é que esta licença não cria um serviço: regula uma realidade que já existe. Segundo o comunicado, a licença visa por agora "regular uma realidade existente sujeitando o serviço atualmente usado às leis sírias", atender necessidades que as redes atuais não cobrem, sobretudo em locais de trabalho e produção longe das redes terrestres, e dar às instituições cuja atividade para quando a internet falha uma ligação de reserva. As antenas que já estão nos telhados são o objeto da licença, não o seu resultado.
+
+A condição técnica que importa ao utilizador é a verificação de identidade. A licença obriga a empresa a verificar a identidade do assinante "para preservar a segurança da comunidade", e exige regularizar os utilizadores atuais registando os seus dados num sistema KYC, segundo o comunicado. Para as contas registadas fora da Síria, o ministério indicou que o assinante deve aguardar a notificação da Starlink no lançamento comercial, que tem 30 dias a partir dessa notificação para transferir a conta para a Síria e confirmar a identidade, e que o serviço é suspenso se o registo não for concluído no prazo.
+
+O grupo que se julga a salvo é quem comprou uma antena no mercado negro e a registou com um nome falso ou com alguém fora do país. Essa conta não se torna automaticamente uma subscrição síria, e quem não concluir o registo no prazo perde o serviço, não apenas paga uma multa. A pergunta prática para essa pessoa é: em nome de quem está a conta agora, tem algo dessa pessoa que prove que a antena é sua, e quem pagará a subscrição depois do registo, porque transferir uma conta exige documentos, não uma palavra-passe.
+
+O segundo grupo é o revendedor: alguém que compra uma subscrição e a distribui a um bairro ou a um edifício. A licença proíbe o assinante de revender o serviço a outros através do recetor e diz que o serviço é bloqueado em qualquer recetor usado nessa infração, segundo o comunicado. O modelo do "pequeno distribuidor" que se espalhou nos últimos anos torna-se assim uma infração após o lançamento comercial, e o bloqueio recai sobre o dispositivo, não apenas sobre a conta.
+
+A primeira decisão de um empresário ou titular de registo comercial é ler a primeira fase tal como é: subscrição institucional, não doméstica. Quem quer uma ligação de reserva para uma fábrica ou um escritório numa zona remota pode começar a preparar-se agora: registo comercial válido, uma morada e equipamentos de um distribuidor autorizado. O funcionário que quer internet mais rápida em casa ficará em redes terrestres pelo menos mais um ano, segundo o comunicado.
+
+A segunda decisão é de quem tem uma conta registada no estrangeiro: preparar os documentos agora e seguir o aviso de lançamento em vez de esperar uma mensagem de um amigo, porque o prazo é de apenas 30 dias. A terceira é dos novos compradores: adquirir equipamentos aprovados através de um distribuidor autorizado, porque uma antena a funcionar com uma conta não registada pode ter o dispositivo bloqueado, e porque o preço no mercado informal não inclui garantia.
+
+Várias cláusulas merecem leitura porque dizem respeito ao utilizador e não à empresa: publicar preços e condições de subscrição com clareza em árabe, adotar procedimentos de reclamação anunciados, a apreciação pela autoridade das objeções às faturas e a sua vigilância da qualidade do serviço e das interrupções, segundo o comunicado. Essas cláusulas significam que o assinante tem um organismo a quem reclamar além da empresa, o que é prático para quem está habituado a que as reclamações de internet não cheguem a ninguém.
+
+A quarta decisão diz respeito a quem pensa na segurança da sua organização: tratar a ligação Starlink como qualquer ligação externa que precisa de política, não como uma solução mágica. A licença obriga a empresa a verificar a identidade do assinante, o que protege a identidade do assinante mas não a rede da organização face a um dispositivo nela ligado. Uma boa ligação de reserva torna-se risco quando se converte numa entrada que nunca passa pela firewall.
+
+O que o comunicado não diz também importa: o valor da licença, as suas taxas e condições comerciais não foram divulgados, nem uma data de lançamento comercial, nem o preço para o utilizador final, como notou a Syria Business Insider. Esses detalhes decidem se o serviço é uma opção prática para uma empresa média ou um luxo para poucos.
+
+Fica o que não se sabe: quantos utilizadores existem hoje, como a autoridade verificará equipamentos vendidos fora dos distribuidores autorizados e se os particulares poderão subscrever em casa após o primeiro ano, como o comunicado sugere. O estabelecido é que a licença foi assinada em 15 de dezembro para todo o território sírio, que a primeira fase é só para instituições e titulares de registos, e que as contas registadas no estrangeiro têm 30 dias a partir do aviso de lançamento.

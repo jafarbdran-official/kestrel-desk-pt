@@ -1,0 +1,37 @@
+---
+title: "Relatórios policiais na dark web: quando o roubado é o depoimento de uma testemunha e não um número"
+date: "2026-12-19"
+category: "Vazamentos de dados"
+slug: "relatorios-policiais-na-dark-web-quando"
+summary: "A 18 de dezembro, a estação NBC 10 do Rhode Island noticiou que documentos com informação pessoal sensível tinham aparecido na dark web semanas depois de um ataque de ransomware ter interrompido as operações do município de East Greenwich."
+cover: "/assets/covers/relatorios-policiais-na-dark-web-quando.webp"
+tags: ["Tecnologia", "Vazamentos de dados"]
+---
+
+A 18 de dezembro, a estação NBC 10 do Rhode Island noticiou que documentos com informação pessoal sensível tinham aparecido na dark web semanas depois de um ataque de ransomware ter interrompido as operações do município de East Greenwich. A estação disse que os documentos incluem relatórios policiais de East Greenwich, uma notificação para comparecer em tribunal e um relatório de lesão dos bombeiros, e que contêm nomes, moradas, telefones, datas de nascimento e números de segurança social.
+
+O que separa este incidente de uma violação comum não é o tipo de ficheiro mas o seu conteúdo. Os relatórios policiais não contêm apenas dados de identidade; contêm depoimentos de vítimas e testemunhas. Um especialista local em segurança chamado Jay Longley, que alertou a estação para os documentos, disse que «informação de vítimas publicada na dark web pode influenciar julgamentos, pode influenciar litígios». Não é exagero: uma testemunha cujo nome, morada e número são publicados num ficheiro público pensa duas vezes antes de depor da próxima vez.
+
+A estação disse que ligou a duas pessoas cujos números aparecem nos documentos para verificar o conteúdo, que ambas confirmaram os incidentes descritos nos relatórios, e que ambas disseram que o município não as tinha avisado de que a sua informação podia ter sido exposta. Um homem esteve envolvido num acidente de moto em julho, e o relatório publicado tem o seu nome, morada, telefone e número de segurança social. O segundo confirmou detalhes de um relatório policial de outubro sobre a morte do pai, e não sabia nada do ataque antes da chamada da estação.
+
+Esse é o problema prático deste incidente: o município sabe que teve um ataque, ainda não sabe quem foi afetado, e não avisou ninguém. O gestor municipal de East Greenwich, Andrew Nota, disse num comunicado à estação que não podia comentar substancialmente a investigação, que o município «não pode corroborar de onde poderá ter vindo a informação que nos forneceu», que «sofremos de facto um ataque criminoso de ransomware, e existe sempre a possibilidade de alguma informação ter sido comprometida», e que a investigação continua com as autoridades e agências privadas.
+
+A lógica de não avisar é compreensível em direito e cara na prática. Uma instituição que avisa antes de confirmar pode anunciar uma fuga que não aconteceu, o que atrai reclamações e custos. O outro lado da equação é que as pessoas cujos números de segurança social foram encontrados em ficheiros publicados não precisam de uma investigação criminal para saber que devem congelar o crédito. Esperar pela confirmação da fonte protege a instituição, não a pessoa.
+
+A condição técnica que o permitiu não é uma falha do relatório policial mas do sistema que guarda cópias desses relatórios. Os relatórios em papel tornaram-se ficheiros, os ficheiros foram para servidores partilhados, e os servidores ficaram na mesma rede que corre o email, os salários e as licenças de obra. Quando toda a rede é cifrada, são cifradas também as cópias de relatórios de que a operação diária não precisa, mas que ali estão porque ninguém as mudou para um lugar melhor protegido.
+
+O jornal local East Greenwich News noticiou que o município soube do ataque a 25 de novembro, e que o gestor municipal disse numa reunião do conselho a 14 de dezembro que a intrusão pode ter começado antes de o município a detetar, que vários sistemas e computadores foram comprometidos e alguns dados cifrados, que o município desligou sistemas e trouxe especialistas, e que nesse dia restaurou o email. Disse que alguns computadores serão substituídos em vez de voltarem a ser usados, e que o município não tenciona negociar com os atacantes nem pagar resgate.
+
+O jornal acrescentou um detalhe que merece uma pausa: o município tem dois funcionários de TI, o pessoal trabalhou sem parar cerca de duas semanas e meia, e foi o seguro cibernético do município que deu acesso a equipas forenses e apoio jurídico. A resposta não foi fraca; foi possível com um mínimo de meios e um limite de tempo claro. Um município que sobrevive a um ataque de ransomware com dois funcionários não sobrevive porque está endurecido mas porque pagou o preço com o tempo do seu pessoal.
+
+O grupo que pensa estar seguro é o município pequeno que diz ter reforçado depois de um ataque anterior. Segundo a estação, East Greenwich sofreu um ataque de ransomware semelhante em 2019, e o gestor municipal disse que depois reforçou a infraestrutura e implementou um sistema de várias camadas. No entanto, o especialista local disse que ao município falta ainda uma proteção concreta contra emails falsos que se fazem passar por responsáveis municipais. É um controlo relativamente barato e conhecido, e a sua ausência significa que as camadas não eram várias onde o atacante entrou.
+
+A decisão de que um responsável municipal ou de uma organização pequena precisa cabe em cinco passos. Primeiro, arrumar os dados: onde estão guardadas cópias de relatórios com números de segurança social e depoimentos de testemunhas, e quem precisa realmente de acesso. Segundo, um plano de notificação que não espere a confirmação criminal: se aparecerem números verificáveis em ficheiros publicados, a notificação é devida mesmo que a fonte não esteja confirmada. Terceiro, treinar o pessoal do email para verificar mensagens imitadas em vez de confiar numa firewall. Quarto, testar mesmo o restauro a partir de cópias de segurança, porque o município restaurou o email ao fim de três semanas, um número que vale a pena saber antes de um incidente e não depois. Quinto, contratar a investigação forense com antecedência, porque o seguro que a fornece depois ajuda, mas chamar uma firma que já conhece a rede antes de um incidente é mais rápido.
+
+As vítimas merecem uma pausa. Uma pessoa cujo relatório foi publicado não perdeu um número; perdeu o controlo de uma história que viveu. Quem fala com a polícia sobre um acidente ou a morte de um familiar supõe que o que diz fica num processo, não que é publicado num mercado. Quando estes ficheiros aparecem, não é só a pessoa que fica afetada mas a confiança pública na polícia, e essa confiança é a condição do seu trabalho.
+
+O que continua desconhecido deve ser dito: quantas pessoas foram afetadas, se está confirmado que os ficheiros publicados vieram da rede do município, se o município vai avisar alguém e quem está por trás do ataque. O que está estabelecido é que relatórios com nomes, moradas e números de segurança social apareceram em dezembro, que duas das pessoas nomeadas confirmaram o seu conteúdo e não tinham tido notícias do município, e que o que foi publicado não eram dados mas depoimentos.
+
+Mais neste site: Bunnings e setenta mil registos, a Quest Diagnostics e 2,45 milhões e o contrato que terminou em outubro.
+
+Também em árabe: النسخة العربية · e em inglês: English version.
