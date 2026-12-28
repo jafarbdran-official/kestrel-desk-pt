@@ -2,7 +2,7 @@
 title: "Barracuda fecha uma falha no seu gateway de correio: a correção trava a entrada, não o intruso"
 date: "2026-12-19"
 category: "Vulnerabilidades"
-slug: "blog-post_19"
+slug: "barracuda-mail-gateway-patch-stops-entry"
 summary: "A 18 de dezembro, a Barracuda Networks anunciou uma atualização de segurança para o seu equipamento Email Security Gateway (ESG) que fecha uma vulnerabilidade explorada em ataques reais, registada como CVE-2026-151754 e reportada pela Mandiant."
 cover: "/assets/covers/blog-post_19.webp"
 tags: ["Barracuda", "gateway de correio", "CVE-2026-151754", "exploração", "correções"]
