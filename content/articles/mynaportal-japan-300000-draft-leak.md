@@ -1,6 +1,6 @@
 ---
 title: "Japão: dados de 300 mil pessoas vazam do Mynaportal e a maioria são pedidos nunca submetidos"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Vazamentos de dados"
 slug: "mynaportal-japan-300000-draft-leak"
 summary: "A Agência Digital do Japão anunciou a 25 de dezembro que os dados de cerca de 300 mil pessoas podem ter vazado do portal governamental Mynaportal, após acesso não autorizado ao sistema de pedidos online e ao serviço de balcão único para constituição de empresas."

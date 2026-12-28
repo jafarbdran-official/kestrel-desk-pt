@@ -1,6 +1,6 @@
 ---
 title: "Electrolux: um script malicioso esteve três meses e meio ativo, e a empresa descobriu-o no dia de Natal"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Vazamentos de dados"
 slug: "electrolux-australia-checkout-skimming"
 summary: "A sueca Electrolux, fabricante de eletrodomésticos, disse no domingo 27 de dezembro que cerca de 18 mil clientes podem ter sido afetados por um ciberataque que roubou os seus dados, incluindo dados de cartões de pagamento, em cinco das suas lojas online na Austrália, segundo a Reuters e a agência australiana AAP."

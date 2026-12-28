@@ -1,6 +1,6 @@
 ---
 title: "Jordânia: um grupo de ransomware alega 38 GB da ATICO-Fakhreldin e a empresa não disse nada"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Ransomware"
 slug: "atico-fakhreldin-interlock-jordan"
 summary: "O grupo Interlock anunciou a 23 de dezembro que invadiu o grupo jordano ATICO-Fakhreldin e levou mais de 38 gigabytes de dados, e publicou a alegação no seu próprio site de fugas. Dois órgãos jordanos, Khaberni e Klyoum, divulgaram a notícia a 26 de dezembro, descreveram a entidade como um conhecido grupo de restauração jordano e citaram a plataforma de monitorização Ransomware.live: o grupo tentou negociar, a…"

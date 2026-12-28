@@ -1,6 +1,6 @@
 ---
 title: "Alberta: 350 mil pessoas em sistemas de teste e números que não se podem mudar"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Vazamentos de dados"
 slug: "alberta-test-systems-breach"
 summary: "O governo da província canadiana de Alberta diz que um incidente de segurança lhe foi comunicado a 12 de dezembro, que uma investigação confirmou que alguém entrou sem autorização em sistemas governamentais, roubou informação e publicou parte dela online, e que o exposto pode incluir nomes, datas de nascimento, moradas, números de cartão de saúde de Alberta e números de seguro social, com até cerca de 350 mil…"

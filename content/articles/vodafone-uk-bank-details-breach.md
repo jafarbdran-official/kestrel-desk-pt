@@ -1,6 +1,6 @@
 ---
 title: "Vodafone: o que vazou não é um cartão mas um número de conta e um código de agência, e essa é a chave de outro tipo de fraude"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Vazamentos de dados"
 slug: "vodafone-uk-bank-details-breach"
 summary: "A Vodafone no Reino Unido disse no domingo 27 de dezembro que um terceiro não autorizado acedeu a «informação limitada» de alguns clientes num ataque que a empresa detetou a 22 de dezembro, que retirou do serviço os sistemas afetados de imediato e que os afetados são menos de 25 mil, segundo o Guardian, a Associated Press e a BleepingComputer."

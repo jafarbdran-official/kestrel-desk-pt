@@ -1,6 +1,6 @@
 ---
 title: "Catar: uma nota oficial sobre tecnologias de reforço da privacidade, e quem decide o que é uma salvaguarda «adequada»"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Privacidade"
 slug: "qatar-ncsa-privacy-advisory"
 summary: "A Agência Nacional de Cibersegurança do Catar publicou uma nota orientadora sobre tecnologias de reforço da privacidade, preparada pelo seu Departamento de Proteção da Privacidade dos Dados Pessoais. O documento tem a referência PDPPL-202605AN (A), versão 0.1, datado de setembro de 2026, ocupa 31 páginas, está classificado como público e dirige-se às entidades abrangidas pela Lei n.º 13 de 2016 sobre a proteção da…"

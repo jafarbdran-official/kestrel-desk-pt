@@ -1,6 +1,6 @@
 ---
 title: "Coreia do Sul: 80 mil utilizadores em dois sites públicos de emprego, e a falha foi um contorno de autenticação"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Vazamentos de dados"
 slug: "korea-hrd-authentication-bypass"
 summary: "O Serviço de Desenvolvimento de Recursos Humanos da Coreia, agência sob o ministério do Trabalho, anunciou a 20 de dezembro que os dados de 80.839 utilizadores dos seus sites Normas Nacionais de Competências e Banco de Competências Profissionais tinham vazado após um ataque externo aos dois sites."
