@@ -10,7 +10,7 @@ Este site é uma plataforma noticiosa especializada em segurança da informaçã
 
 **Natureza do conteúdo:** Os materiais publicados são conteúdos noticiosos e de sensibilização. Não constituem aconselhamento de segurança, jurídico ou técnico vinculativo e não devem ser usados em vez da avaliação de um especialista no seu caso.
 
-**Exatidão e correções:** Trabalhamos para verificar a informação antes de a publicar e indicamos as fontes originais. Quando ocorre um erro, corrigimo-lo no próprio artigo e assinalamos a correção. Para comunicar um erro: jfrbdran@gmail.com.
+**Exatidão e correções:** Trabalhamos para verificar a informação antes de a publicar e indicamos as fontes originais. Quando ocorre um erro, corrigimo-lo no próprio artigo e assinalamos a correção. Para comunicar um erro: contact@jafarbdran.com.
 
 **Ligações externas:** O site contém ligações a outros sites, e não somos responsáveis pelo seu conteúdo nem pelas suas políticas.
 
@@ -18,4 +18,4 @@ Este site é uma plataforma noticiosa especializada em segurança da informaçã
 
 **Alteração dos termos:** Estes termos podem ser atualizados quando necessário, e vigora a versão aqui publicada.
 
-**Contacto:** jfrbdran@gmail.com
+**Contacto:** contact@jafarbdran.com
