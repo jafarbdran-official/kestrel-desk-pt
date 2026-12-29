@@ -15,7 +15,7 @@ summary: "Endereços oficiais de correspondência."
 
 <h2>Correções</h2>
 
-Envie a ligação do artigo e a descrição do erro para <a href="mailto:contact@jafarbdran.com">contact@jafarbdran.com</a>; os pedidos são tratados segundo a [política editorial](/p/editorial-policy.html).
+Envie a ligação do artigo e a descrição do erro para [contact@jafarbdran.com](mailto:contact@jafarbdran.com); os pedidos são tratados segundo a [política editorial](/p/editorial-policy.html).
 
 <h2>Site oficial</h2>
 
