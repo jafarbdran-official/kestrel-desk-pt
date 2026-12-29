@@ -12,4 +12,4 @@ Escreve aqui sobre fugas de dados, vulnerabilidades, ransomware, políticas de p
 
 Esta é a edição portuguesa do seu site de notícias. É traduzida do original árabe, que é a referência em caso de divergência. É membro da Federação Internacional de Jornalistas (IFJ).
 
-Para correspondência e correções: <a href="/p/contact.html">contacto</a>.
+Para correspondência e correções: [contacto](/p/contact.html).

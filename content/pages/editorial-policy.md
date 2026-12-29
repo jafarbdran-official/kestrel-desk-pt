@@ -22,7 +22,7 @@ As edições não árabes são traduzidas automaticamente do texto árabe e não
 
 Quando um artigo publicado está errado, o próprio artigo é corrigido e a correção é anotada no fim com a data. Os artigos não são apagados nem reescritos em silêncio. Um erro substancial leva um aviso no topo.
 
-Para comunicar um erro: <a href="/p/contact.html">contacto</a> com a ligação do artigo e a descrição do problema.
+Para comunicar um erro: [contacto](/p/contact.html) com a ligação do artigo e a descrição do problema.
 
 <h2>Imagens</h2>
 
