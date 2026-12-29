@@ -1,20 +1,19 @@
 ---
 title: "Privacidade"
 slug: "privacy"
-dir: "rtl"
-summary: "Privacidade"
+summary: "Política de privacidade"
 ---
 
-هذا الموقع لا يجمع أي بيانات شخصية عن زواره.
+Este site não recolhe quaisquer dados pessoais sobre os seus visitantes.
 
-**ما لا نجمعه:** لا حسابات ولا تسجيل ولا تعليقات ولا نشرة بريدية. لا نستخدم Google Analytics ولا أي أداة تتبّع أو إعلانات، ولا نضع أي كوكي.
+**O que não recolhemos:** Sem contas, sem registo, sem comentários, sem newsletter. Não usamos o Google Analytics nem qualquer ferramenta de rastreamento ou publicidade, e não colocamos cookies.
 
-**ما يُحفظ على جهازك:** الخيار الوحيد المحفوظ هو وضع القراءة (ليلي أو نهاري)، ويبقى في متصفحك ولا يصل إلينا.
+**O que fica guardado no seu dispositivo:** A única preferência guardada é o modo de leitura (noturno ou diurno); fica no seu navegador e não chega até nós.
 
-**الاستضافة:** الموقع مستضاف على GitHub Pages، والاستضافة تسجّل عناوين IP لأسباب أمنية وتشغيلية وفق سياساتها.
+**Alojamento:** O site está alojado no GitHub Pages, e o alojamento registra endereços IP por razões de segurança e operacionais segundo as suas próprias políticas.
 
-**الخطوط والملفات:** جميع الخطوط والملفات تُحمَّل من الموقع نفسه، ولا يرسل الموقع أي طلب إلى خدمة خارجية عند تصفّحه.
+**Tipos de letra e ficheiros:** Todos os tipos de letra e ficheiros são carregados do próprio site, e o site não envia qualquer pedido a um serviço externo quando o visita.
 
-**البريد:** إذا راسلتنا على بريد الموقع، نحتفظ برسالتك للرد عليها فقط، ويمكنك طلب حذفها في أي وقت.
+**Correio eletrónico:** Se nos escrever para o endereço de correio do site, guardamos a sua mensagem apenas para lhe responder, e pode pedir a sua eliminação a qualquer momento.
 
-**للتواصل:** privacy@jafarbdran.com
+**Contacto:** privacy@jafarbdran.com
