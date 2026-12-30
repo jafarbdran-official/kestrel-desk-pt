@@ -1,0 +1,25 @@
+---
+title: "Três autoridades árabes alertam numa semana: a fraude passou de roubar os dados a roubar o código"
+date: "2026-12-30T16:34:30+03:00"
+category: "الخصوصية"
+slug: "qatar-jordan-iraq-otp-fraud-warnings"
+summary: "A 30 de dezembro, o Centro de Informação de Crédito do Catar alertou contra qualquer pedido de partilha de palavra-passe ou código de verificação por telefone, SMS ou e-mail, sublinhando que nenhuma instituição bancária fiável pede esses dados e que todo pedido desse tipo é uma t"
+cover: "/assets/covers/qatar-jordan-iraq-otp-fraud-warnings.webp"
+tags: ["Catar", "Jordânia", "Iraque", "phishing", "códigos de verificação", "imitação de voz", "cartões", "sensibilização"]
+---
+
+A 30 de dezembro, o Centro de Informação de Crédito do Catar alertou contra qualquer pedido de partilha de palavra-passe ou código de verificação por telefone, SMS ou e-mail, sublinhando que nenhuma instituição bancária fiável pede esses dados e que todo pedido desse tipo é uma tentativa de fraude. No mesmo dia, a Autoridade Reguladora das Telecomunicações da Jordânia alertou os cidadãos para ofertas de compras falsas e ligações de remetentes desconhecidos ou que se fazem passar por instituições oficiais, e acrescentou um aviso que merece atenção: não responder a uma chamada que pede uma transferência com a voz de um familiar, porque a voz pode ser gerada por inteligência artificial, exceto após devolver a chamada para verificar. Dois dias antes, o Banco Central do Iraque pediu aos titulares de cartões de pagamento que não revelassem o PIN nem as palavras-passe, não enviassem fotos nítidas do cartão por aplicações de mensagens e abrissem a aplicação bancária aprovada em vez de tocar numa ligação.
+
+Três instituições, três países e quase uma mensagem. A coincidência não é acaso: mostra que os reguladores vêem o mesmo padrão nos dados de reclamações. A fraude já não depende de entrar na sua conta, mas de o convencer a entregar a chave com a própria mão.
+
+A condição técnica dessa mudança é simples e incómoda. A autenticação em dois passos por código no telefone protegeu contas durante anos contra palavras-passe roubadas e passou a ser o alvo. Uma página de acesso falsa recolhe a palavra-passe e o código no mesmo momento, ou um «funcionário do banco» pede o código para travar uma operação suspeita, ou uma aplicação pede permissão para ler mensagens. Em casos avançados a chamada é retransmitida ou a voz gravada para uma segunda tentativa. O atacante não precisa de uma falha nos sistemas do banco, só de dois minutos de atenção da vítima.
+
+Quem está realmente exposto? Não quem não entende de tecnologia. O exposto é quem confia no contexto: espera um reembolso, recebe uma mensagem em nome de um banco que usa mesmo, ou uma chamada tardia quando sabe que tem uma operação pendente. A confiança no contexto é exactamente o que o fraudador constrói: um número que parece oficial, um nome de funcionário, o conhecimento dos últimos quatro dígitos do cartão. E quem se julga fora de alcance é o jovem profissional que diz que isto não lhe acontece, quando é alvo principal porque a conta leva um salário e limites de transferência.
+
+Mais importante: as três instituições falam de comportamento diário, não de uma violação institucional. Isso fixa a decisão: a sensibilização sozinha não resolve, porque pede vigilância permanente enquanto o atacante precisa de um acerto. A solução real reduz o valor do que é roubado: chaves resistentes a phishing em vez de códigos por SMS, aprovação de operações sensíveis dentro da aplicação e não por telefone, limites diários e um atraso obrigatório ao adicionar um novo beneficiário. Os bancos que o fazem reduzem perdas antes de explicar ao cliente porque é que o dinheiro saiu.
+
+Ao utilizador servem quatro regras, repetidas nos três textos com outras palavras. Primeira: nunca partilhar um código de verificação, seja qual for o cargo do interlocutor, porque o código é a sua assinatura. Segunda: introduzir dados apenas numa aplicação que abriu, nunca numa ligação recebida. Terceira: qualquer pedido de transferência com a voz de um familiar verifica-se ligando para o número antigo e fazendo uma pergunta que só essa pessoa saiba. Quarta: a foto de um cartão não é dado comum, não vai por WhatsApp nem fica na galeria.
+
+Uma pergunta merece ser feita aos próprios reguladores: porque continuam os bancos da região a usar um código de texto como método principal, quando os ataques a esse código são conhecidos há anos? A resposta costuma ser que a mudança é cara, exige modernizar sistemas antigos e os clientes queixar-se-ão da fricção. Mas o custo de uma queixa é menor do que indemnizar um cliente que perdeu as poupanças numa chamada, e menor do que a confiança perdida quando as pessoas descobrem que a proteção era de papel.
+
+Um aviso oficial é útil e não basta. Um Estado que repete o alerta em cada época sem modernizar a sua infraestrutura de autenticação pede ao cidadão que carregue com a segurança. A diferença entre um aviso seguido de ação e um aviso publicado e esquecido é a diferença entre uma instituição que protege e outra que reparte responsabilidade.
