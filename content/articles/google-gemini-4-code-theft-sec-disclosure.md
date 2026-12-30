@@ -1,12 +1,24 @@
 ---
 title: "Google admite roubo do código do Gemini 4 em seu laboratório: o que saiu e o que a empresa não disse"
 date: "2026-12-30"
+updated: "2026-12-30T10:50:00+03:00"
 category: "Segurança corporativa"
 slug: "google-gemini-4-code-theft-sec-disclosure"
 summary: "Uma comunicação à comissão de valores mobiliários dos Estados Unidos afirma que um atacante explorou uma vulnerabilidade envolvendo credencial de funcionário e entrou num ambiente de testes em nuvem entre 24 e 25 de dezembro, levando cópias do código de dois modelos Gemini públicos. O Google diz que dados de usuários não foram afetados e não revelou quanto código foi levado nem quem está por trás."
 cover: "/assets/covers/google-gemini-4-code-theft-sec-disclosure.webp"
 tags: ["Google", "Gemini 4", "vazamento", "credencial de funcionário", "SEC", "inteligência artificial", "roubo de código", "Alphabet"]
 ---
+Atualização, 30 de dezembro de 2026:
+
+A Google disse na terça-feira, 29 de dezembro, que um intruso obteve cópias do código de dois dos seus modelos de inteligência artificial mais recentes, Gemini 4 Hydrogen e Gemini 4 Carbon, após uma intrusão num ambiente de testes na nuvem separado, nos dias 24 e 25 de dezembro. A BBC noticiou a revelação e a agência France-Presse recolheu detalhes do blogue da empresa, assinado por Heather Adkins, vice-presidente de engenharia de segurança, e Chris Betz, responsável de segurança da Google Cloud.
+
+O comunicado diz que o atacante explorou uma vulnerabilidade ligada a uma credencial de funcionário, como uma palavra-passe, para chegar ao ambiente de testes, que as equipas de segurança cortaram o acesso e que não há sinais de manipulação de qualquer modelo nem de acesso não autorizado a dados de clientes, utilizadores ou de treino. Acrescenta que a Google trabalha com o FBI e que o caso faz parte de "várias tentativas" de aceder, destilar ou roubar o código dos seus modelos e de outras empresas de IA.
+
+A frase mais importante é a que falta: a empresa não esclareceu se os pesos dos modelos também foram copiados. A diferença é fundamental, porque o código é a planta da fábrica e os pesos são a fábrica, o conhecimento adquirido no treino. A France-Presse citou um antigo responsável britânico de segurança dizendo que o acesso aos pesos permitiria retirar as salvaguardas, uma capacidade nunca vista. Citou também Sella Nevo, antigo funcionário da Google e diretor fundador do centro RAND para IA e segurança: o incidente é grave e a incerteza sobre os pesos e sobre quem está por trás agrava tudo.
+
+A condição técnica não foi uma falha do modelo mas da fronteira entre ambientes: o ambiente de testes está separado da produção, mas contém cópias completas do código e os engenheiros entram nele todos os dias, pelo que uma única credencial basta para quebrar a separação. Separar ambientes não significa nada se a mesma conta serve nos dois.
+
+O caso surge numa vaga de intrusões assistidas por IA e num momento político direto: as grandes empresas de IA foram chamadas a depor no Congresso em fevereiro, e o novo presidente da comissão de Energia e Comércio da Câmara anunciou a audição nesse mesmo dia.
 
 Em uma comunicação formal à Comissão de Valores Mobiliários dos Estados Unidos, a Alphabet, controladora do Google, reconheceu que um atacante acessou entre 24 e 25 de dezembro um ambiente de testes em nuvem independente que hospeda modelos Gemini, e obteve cópias do código de dois modelos disponíveis ao público: Gemini 4 Hydrogen e Gemini 4 Carbon. A comunicação foi protocolada na terça-feira, 29 de dezembro, sob o item 1.05 do formulário 8-K, reservado a incidentes de segurança cibernética relevantes, e no mesmo dia o Google publicou um texto em seu blog de segurança assinado por Heather Adkins, vice-presidente de engenharia de segurança, e Chris Betz, diretor de segurança do Google Cloud.
 
