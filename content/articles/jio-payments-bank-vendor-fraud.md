@@ -1,0 +1,25 @@
+---
+title: "Índia: 17 minutos e 3,63 crore de rupias fora da rede de agentes de um banco de pagamentos"
+date: "2026-12-30T12:32:59+03:00"
+category: "أمن الشركات"
+slug: "jio-payments-bank-vendor-fraud"
+summary: "A Jio Financial Services disse na quarta-feira, 30 de dezembro, numa comunicação às bolsas, que um incidente cibernético atingiu um sistema de fornecedor usado pela sua subsidiária Jio Payments Bank, que o sistema afetado foi desligado 32 minutos após a deteção a 19 de dezembro,"
+cover: "/assets/covers/jio-payments-bank-vendor-fraud.webp"
+tags: ["Índia", "Jio Payments Bank", "correspondentes", "pagamentos instantâneos", "fraude", "fornecedores", "divulgação"]
+---
+
+A Jio Financial Services disse na quarta-feira, 30 de dezembro, numa comunicação às bolsas, que um incidente cibernético atingiu um sistema de fornecedor usado pela sua subsidiária Jio Payments Bank, que o sistema afetado foi desligado 32 minutos após a deteção a 19 de dezembro, que a investigação forense, a análise de causa raiz e a remediação estão concluídas, que o caso foi reportado à CERT-In e à CSITE-RBI, e que não há impacto material nas operações. A comunicação respondia a uma pergunta das bolsas de 29 de dezembro, após uma notícia.
+
+A notícia que motivou a pergunta traz um número e um relógio: 3,63 crore de rupias, cerca de 400 mil dólares, saíram da plataforma em 17 minutos, entre as 14h48 e as 15h05 de 19 de dezembro. A empresa não confirmou esse valor, e a diferença deve ficar clara: o incidente, o desligamento e o reporte estão confirmados; a soma vem de notícias baseadas numa queixa policial.
+
+A parte atingida não foi a aplicação do banco nem a conta de um cliente mas um fornecedor tecnológico chamado EpikInDiFi Software and Solutions, ligado às transações da rede de correspondentes de negócio, os agentes que recebem depósitos em dinheiro, pagam levantamentos e cobram comissões pelo banco onde as agências não chegam. Segundo as notícias, o banco tinha dado a esses agentes contas virtuais, e o sistema do fornecedor estava ligado à rede do banco para gerir transações, pelo que o dinheiro saiu das contas virtuais para contas beneficiárias através do sistema de pagamentos instantâneos IMPS. O departamento de risco de fraude do banco detetou a atividade, o caso chegou à polícia cibernética de Navi Mumbai, cerca de 68 lakh de rupias foram congeladas em contas suspeitas, e algumas contas primárias foram rastreadas a Baramulla, em Jammu e Caxemira, e ao Rajastão.
+
+A condição técnica não é uma falha de um sistema bancário central mas da fronteira entre o banco e o seu fornecedor. Uma rede de agentes precisa de ligação direta aos sistemas do banco para registar depósitos, levantamentos e comissões, e essa ligação faz do fornecedor parte do caminho do dinheiro e não um simples fornecedor de software. Quando um computador de uma empresa pequena está ligado a uma rede bancária, proteger esse computador passa a ser parte de proteger o banco, diga-o ou não um contrato.
+
+A diferença entre 17 e 32 minutos é o centro da história. O dinheiro saiu em dezassete; o sistema foi desligado em trinta e dois. A deteção chegou depois do início das transferências e o desligamento depois da primeira vaga. Em pagamentos instantâneos não há tempo para reunião: ou uma regra automática trava a transferência, ou o dinheiro sai.
+
+Quem está realmente exposto? O agente que põe dinheiro numa conta virtual para servir clientes nesse dia, porque o seu saldo se move primeiro. Depois o banco, porque a confiança dos agentes e da rede é o seu ativo real. Depois o cliente ao balcão que quer levantar e não encontra nada. E quem se julga fora de alcance é toda a instituição que diz que o fornecedor "é responsável pela sua segurança": o contrato transfere a responsabilidade legal, não o risco técnico.
+
+A decisão para uma instituição financeira tem cinco pontos. Primeiro, separar as redes de agentes e fornecedores da rede bancária interna, para que uma máquina do fornecedor chegue a uma interface definida e a mais nada, com o mínimo de privilégios. Segundo, limites automáticos de velocidade por agente e por janela de tempo, que travem o segundo lote antes de começar em vez de revisão depois da vaga. Terceiro, verificação fora de canal em qualquer salto de comportamento, por telefone ou com confirmação humana. Quarto, tratar as contas virtuais como ponto sensível em si, porque juntar grandes somas em contas intermédias torna-as alvo rentável. Quinto, formar os agentes para que qualquer pedido de alteração de definições ou credenciais passe por um canal conhecido, porque um ataque vindo do fornecedor começa muitas vezes numa conta ou num equipamento do outro lado.
+
+Fica uma questão de governação, a que mais importa a quem não é especialista: o incidente ocorreu a 19 de dezembro e a comunicação à bolsa chegou a 30, depois de uma notícia e de uma pergunta. Não é necessariamente ocultação, porque as regras de divulgação dependem da materialidade, mas levanta uma pergunta legítima em qualquer mercado: quem decide que um incidente não é material, com que critério, e quando é que as contrapartes sabem.
