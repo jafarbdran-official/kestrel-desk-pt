@@ -1,12 +1,20 @@
 ---
 title: "PaperCut corrige sete falhas exploradas em servidores de impressão expostos à internet"
 date: "2026-12-30T09:56:00+03:00"
+updated: "2026-12-31T15:58:00+03:00"
 category: "ثغرات وبرمجيات"
 slug: "papercut-seven-zero-days-print-servers"
 summary: "A PaperCut lançou em 29 de dezembro duas atualizações de segurança, 26.0.8 e 25.0.15, que fecham sete vulnerabilidades usadas por atacantes em servidores de impressão acessíveis pela internet. No"
 cover: "/assets/covers/papercut-seven-zero-days-print-servers.webp"
 tags: ["PaperCut", "falhas exploradas", "servidores de impressão", "execução remota", "escalada de privilégios", "inteligência artificial", "correções"]
 ---
+Atualização, 31 de dezembro de 2026:
+
+A Agência de Cibersegurança e Infraestruturas dos Estados Unidos acrescentou em 30 de dezembro quatro falhas do PaperCut NG/MF ao seu catálogo de vulnerabilidades exploradas conhecidas e fixou 2 de janeiro de 2027 como prazo de remediação. São: autenticação fraca na função XML-RPC do Release Station que permite a um atacante não autenticado obter um token válido (9,3); granularidade insuficiente do controlo de acesso numa API externa que permite a um utilizador autenticado com poucos privilégios alterar definições de segurança restritas (7,1); controlo externo de um caminho de ficheiro que permite escrever onde a conta do servidor de aplicações pode escrever (5,9); e desserialização de dados não confiáveis que permite executar código com privilégios do servidor de aplicações (9,2). As duas últimas afetam apenas instâncias MF.
+
+A PaperCut lançou o patch da primeira em 10 de dezembro e os restantes esta semana. Disse ter conhecimento de um número reduzido de ataques a servidores acessíveis a partir da internet, e pediu atualização imediata ou limitação da exposição e desconexão do servidor até concluir a correção.
+
+A empresa indicou indicadores a verificar: contas desconhecidas ou nomes que imitam administradores, contas criadas e apagadas rapidamente, alterações inesperadas em permissões de administração, ações de digitalização e definições desconhecidas, extensões inesperadas no diretório server/lib-ext, um server.log ausente, encurtado ou alterado, e reinícios sem explicação. Para quem ainda não corrigiu, o aviso de ontem passou a ser um prazo a dois dias.
 
 A PaperCut lançou em 29 de dezembro duas atualizações de segurança, 26.0.8 e 25.0.15, que fecham sete vulnerabilidades usadas por atacantes em servidores de impressão acessíveis pela internet. No boletim, a empresa afirma que os ataques encadearam até quatro falhas para chegar à execução de código no servidor de aplicação, que conhece um número pequeno de ataques anteriores ao lançamento e que não confirmou uma nova onda depois dele.
 
