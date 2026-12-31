@@ -1,0 +1,33 @@
+---
+title: "O Catar constrói o seu aparato regulatório: uma nova nota sobre privacidade e uma lei que deixa as garantias à agência"
+date: "2026-12-31T16:05:54+03:00"
+category: "الخصوصية"
+slug: "qatar-ncsa-privacy-compliance-year"
+summary: "A Agência Nacional de Cibersegurança do Catar publicou uma nota orientadora sobre tecnologias que reforçam a privacidade, elaborada pelo seu Departamento de Proteção da Privacidade de Dados Pessoais e dirigida às entidades abrangidas pela Lei n.º 13 de 2016 sobre a proteção da pr"
+cover: "/assets/covers/qatar-ncsa-privacy-compliance-year.webp"
+tags: ["Catar", "Agência Nacional de Cibersegurança", "proteção de dados", "Lei 13 de 2016", "classificação de dados", "computação em nuvem", "governança"]
+---
+
+A Agência Nacional de Cibersegurança do Catar publicou uma nota orientadora sobre tecnologias que reforçam a privacidade, elaborada pelo seu Departamento de Proteção da Privacidade de Dados Pessoais e dirigida às entidades abrangidas pela Lei n.º 13 de 2016 sobre a proteção da privacidade de dados pessoais que recolhem e tratam dados pessoais. O The Peninsula noticiou os detalhes da nota em 27 de dezembro.
+
+O objetivo declarado é ir além da enumeração de requisitos legais e ajudar as entidades a traduzi-los em medidas práticas e estruturas de governança, apoiar a responsabilização e integrar a gestão da privacidade no trabalho diário. A nota afirma que não substitui a lei, não é exaustiva e que a legislação catari prevalece em qualquer conflito.
+
+O mais importante na nota não é o que ela pede, mas o que exclui. Diz claramente que a entidade em causa «assume plena responsabilidade legal por qualquer prática relativa à proteção da privacidade dos seus próprios dados pessoais», incluindo a revisão e atualização periódicas das suas políticas e procedimentos. A nota não é um escudo jurídico e não deve ser lida como tal.
+
+A base legal tem duas camadas. O Decreto Amiri n.º 1 de 2021 criou a agência e atribuiu ao departamento a responsabilidade de executar a Lei n.º 13 de 2016 e as decisões associadas. O artigo 27 da lei dá ao departamento autoridade para tomar as medidas necessárias ao cumprimento das suas disposições. O artigo 8.º, n.º 3, é o que merece uma pausa: atribui ao departamento a tarefa de determinar as garantias administrativas, técnicas e físicas que as entidades devem observar.
+
+Esse número desloca o lugar da decisão. Em muitos regimes a entidade decide os seus próprios controlos e depois responde por resultados; aqui o órgão competente determina as garantias e a entidade que trata os dados aplica-as. Quem constrói o seu sistema sobre o princípio «sabemos o que é melhor para nós» encontrará um regulador a fixar o mínimo, não um menu.
+
+A nota faz parte de um caminho que a agência construiu ao longo do ano, e esse caminho deve ser lido em conjunto e não como itens dispersos. Em janeiro a Qatar Navigation (Milaha) concluiu o seu roteiro de conformidade com a Norma Nacional de Garantia da Informação, renovou a certificação e ampliou a cobertura em toda a organização. Em abril a agência lançou uma Ferramenta de Avaliação da Privacidade na Computação em Nuvem para ajudar entidades públicas e privadas a medir práticas e identificar lacunas. Em junho apresentou um quadro unificado de classificação de dados em cinco níveis para orientar a gestão da informação por sensibilidade e público autorizado. Em julho publicou a segunda parte de um livro branco conjunto com a GSMA sobre a proteção das redes de telecomunicações do Catar. Em outubro assinou um memorando com a CREST International sobre normas e reconhecimento mútuo de fornecedores de testes de intrusão e informou que a sua Iniciativa Nacional de Segurança Digital chegou a 59.667 beneficiários em 322 instituições participantes.
+
+Na prática, o mais importante é o quadro de classificação em cinco níveis, porque a proteção se constrói sobre a classificação e não sobre a intenção. Uma entidade que não consegue dizer qual dos seus sistemas guarda os dados mais sensíveis, quem lhes pode aceder e para onde são transferidos não protege nada em concreto e acaba por proteger tudo por igual, ou seja, por não proteger nada na realidade. As grandes violações na região e fora dela começam geralmente numa empresa que sabe que tem dados importantes, mas não exatamente onde estão.
+
+A ferramenta de avaliação da nuvem merece atenção por uma razão prática: poucas entidades hoje guardam os dados num edifício que possuem. A pergunta não é «a nuvem é segura», mas quem pode ler os nossos dados, ao abrigo de que lei, e se podemos recuperá-los e sair se decidirmos. São questões contratuais antes de serem técnicas, e costumam ser feitas uma vez na assinatura e nunca mais.
+
+O documento de telecomunicações com a GSMA diz respeito à camada por onde passam todos os dados. Um operador não transporta apenas o conteúdo dos clientes: vê quem liga a quem e quando, e esses metadados por si só revelam muito. O reconhecimento mútuo de fornecedores de testes de intrusão com a CREST responde a um problema prático: quem compra um teste normalmente não sabe quem o realizou nem o que cobriu, e o certificado passa a substituir a pergunta. É um substituto incompleto, porque um bom teste mede-se pelo que tentou quebrar, não por quem o assinou.
+
+Também nesse caminho, em outubro a agência realizou a quinta Conferência Anual de Governança e Garantia Cibernética, e em agosto ampliou o seu Acampamento de Cibersegurança para Jovens com participação remota para mais de mil estudantes, ao lado da sétima turma do seu programa de capacitação na Academia Nacional de Cibersegurança. A agência constrói três camadas ao mesmo tempo: base regulatória, ferramentas de avaliação e pessoas.
+
+E o que significa isto para o leitor? Se trabalha numa entidade catari que recolhe dados pessoais, o resultado deste ano não são comunicados, mas documentos que já deveria ter: uma classificação dos seus dados, uma avaliação das suas práticas na nuvem, uma política de privacidade revista periodicamente e um responsável designado que saiba que assume a responsabilidade plena. E se é uma pessoa que lida com uma entidade catari, o critério com que pode questioná-la é simples: sabem onde estão os meus dados, quem os lê e porque os guardam?
+
+Fica a lacuna que nenhuma regulação fecha: a lei fixa a garantia e a entidade é quem a usa ou ignora. Por isso a frase mais honesta da nota é a que lhe nega o estatuto de escudo. Um regulador maduro não se mede pelo número de guias que emite, mas pelo número de entidades capazes de demonstrar, numa única página, onde vivem os seus dados mais sensíveis e quem lhes pode chegar.
