@@ -1,12 +1,22 @@
 ---
 title: "Um chip local ou nenhum aplicativo: bancos do Golfo, do Egito e da Jordânia redesenham a confiança no telefone do viajante"
 date: "2027-01-01T00:06:37+03:00"
+updated: "2027-01-01T23:05:00+03:00"
 category: "أمن الشركات"
 slug: "gulf-egypt-jordan-banking-apps-foreign-sim-restriction"
 summary: "Na última semana, um viajante num aeroporto estrangeiro pode abrir o aplicativo do seu banco e encontrar apenas uma recusa. Na Arábia Saudita, o comitê de informação e esclarecimento bancários dos bancos sauditas informou em 20 de dezembro que alguns bancos exigem um chip emitido"
 cover: "/assets/covers/gulf-egypt-jordan-banking-apps-foreign-sim-restriction.webp"
 tags: ["aplicativos bancários", "roaming internacional", "chip local", "fraude online", "Arábia Saudita", "Egito", "Jordânia", "Kuwait", "proteção de contas"]
 ---
+Atualização, 1 de janeiro de 2027
+
+A decisão do Banco Central da Jordânia entrou em vigor hoje, 1 de janeiro de 2027. De hoje até 9 de janeiro, uma aplicação financeira ou bancária não pode ser usada fora do reino a não ser através de uma linha jordaniana com roaming internacional ativado, como anunciou o banco central em 27 de dezembro. O acesso regressa por todas as redes locais e internacionais a partir de 10 de janeiro, depois de os bancos e as empresas de pagamento eletrónico completarem requisitos técnicos e de segurança adicionais.
+
+O diretor executivo da unidade de resposta a incidentes cibernéticos do banco central para o setor financeiro e bancário, Ibrahim Al-Shafei, disse que o banco impôs requisitos de segurança obrigatórios aos bancos e prestadores de serviços financeiros, e que um período de restrição anterior durou cerca de dezassete dias e não afetou as transferências recebidas dos emigrantes, limitando-se a entrar nas contas e a movimentar dinheiro dentro delas, incluindo o pagamento de faturas.
+
+Não foi anunciada qualquer intrusão em nenhum dos três países. O presidente executivo do Banco Nacional do Egito, Mohamed El-Etreby, disse em declarações televisivas que os bancos egípcios não foram invadidos e que as restrições são temporárias e preventivas.
+
+Para o viajante, hoje: ative o roaming na sua linha nacional antes de partir e deixe-o ativo, confirme com o seu banco se exige um SIM nacional e mantenha um segundo canal para a sua conta, já que o centro de chamadas continua disponível. O Banco Central da Jordânia lembra no seu comunicado que os bancos e as empresas de pagamento não pedem para atualizar dados através de ligações, e que a palavra-passe e o código de verificação não se partilham com ninguém.
 
 Na última semana, um viajante num aeroporto estrangeiro pode abrir o aplicativo do seu banco e encontrar apenas uma recusa. Na Arábia Saudita, o comitê de informação e esclarecimento bancários dos bancos sauditas informou em 20 de dezembro que alguns bancos exigem um chip emitido por uma operadora saudita para entrar nos aplicativos a partir do exterior do reino, e que a medida é preventiva para proteger contas, recursos e dados. No Egito, o Banque Misr começou a aplicar a condição em 28 de dezembro, e o Banco Nacional do Egito e o Commercial International Bank anunciaram medidas semelhantes que restringem o uso dos aplicativos no exterior a um chip egípcio com roaming internacional ativado. Na Jordânia, o banco central anunciou em 27 de dezembro que de 1 a 9 de janeiro de 2027 o acesso a aplicativos financeiros e bancários a partir do exterior ficará limitado a linhas jordanianas com roaming ativado, e que o acesso voltará por todas as redes locais e internacionais a partir de 10 de janeiro, depois que bancos e empresas de pagamento eletrônico cumprirem requisitos técnicos e de segurança adicionais.
 
