@@ -2,6 +2,7 @@
 title: "Estreito de Ormuz: aviso de interferências na navegação, e navios chamados a comunicar a própria interferência"
 date: "2027-01-02T15:02:52+03:00"
 category: "أخبار تقنية"
+sections: ["Ciberguerra"]
 slug: "strait-of-hormuz-electronic-warfare-ais-gps-interference"
 summary: "Em 2 de janeiro, a britânica UKMTO, responsável pela segurança marítima, emitiu um aviso breve aos navios no estreito de Ormuz: tem conhecimento de «atividade militar significativa no estreito de Ormuz», os navegadores devem contar com «potencial interferência eletrónica elevada,"
 cover: "/assets/covers/strait-of-hormuz-electronic-warfare-ais-gps-interference.webp"
